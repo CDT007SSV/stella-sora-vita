@@ -233,7 +233,7 @@
     {
      "g": "Apoyo",
      "b": "Extends Observation Point duration. Up to 2 Observation Points can be present at the same time. Reduces Tactical Mapping's attack interval. When Tactical Mapping deals DMG, increases the target's Terra DMG Taken.",
-     "d": "Extends Observation Point duration by 10s. Up to 2 Observation Points can be present at the same time. Reduces Tactical Mapping's DMG dealing Interval and it can deal damage to the same target at most once per second. In an all-Terra squad, when Tactical Mapping deals DMG, increases the target's Terra DMG Taken by 6.7% for 3s, stacking up to 3 times."
+     "d": "Extends Observation Point duration by 10s, letting you have up to 2 active points at once. Reduces Tactical Mapping's attack interval, dealing DMG to the same target at most once every 1s. In an all-Terra squad, Tactical Mapping DMG increases the target's Terra DMG Taken by 6.7% for 3s, up to 3 stacks."
     },
     {
      "g": "Apoyo",
@@ -2494,7 +2494,7 @@
     {
      "g": "Apoyo",
      "b": "Increases the Support Skill's … and the number of explosions.",
-     "d": "Increases the … of jump slam explosions from Armed Assault (Support Skill) by …. Increases the number of explosions of each jump slam by 1. Resets when the Support Skill ends."
+     "d": "Increases the … of jump slam explosions from Armed Assault (Support Skill) by …. Each jump slam triggers 1 more explosion than the last. Resets when the Support Skill ends."
     },
     {
      "g": "Apoyo",
@@ -3722,6 +3722,139 @@
      "g": "Común",
      "b": "When the Ultimate blocks hostile projectiles, the main Trekker gains Energy.",
      "d": "When Call of the Wild (Ultimate) blocks hostile projectiles, the main Trekker gains … Energy."
+    }
+   ]
+  },
+  {
+   "cid": 121,
+   "name": "Kaede",
+   "rarity": 5,
+   "element": "Ignis",
+   "role": "Versatile",
+   "wikiUrl": "https://stellasora.miraheze.org/wiki/Kaede",
+   "imageUrl": "https://stellasora.miraheze.org/wiki/Special:FilePath/Kaede.png",
+   "hp": 87563,
+   "atk": 7426,
+   "style": "Steady",
+   "faction": "Petal Bloom",
+   "attack": "Melee",
+   "names": {
+    "jp": "カエデ",
+    "kr": "카에데",
+    "cn": "枫"
+   },
+   "va": {
+    "jp": "村田綾香",
+    "cn": "苏子芜"
+   },
+   "profile": "Petal Bloom's warm and dependable big sister. Threaten her family, though, and she won't hesitate to take up her Sword & Shield, showing just how fierce she can be.",
+   "birthday": "October 21th",
+   "info": [
+    {
+     "k": "Affiliation",
+     "v": "Petal Bloom"
+    },
+    {
+     "k": "Skills",
+     "v": "Part-time jobs, logistics, headpats"
+    },
+    {
+     "k": "Address",
+     "v": "Petal Bloom Camp, Eastern Forest, Philae Outskirts"
+    },
+    {
+     "k": "Experience",
+     "v": "3 years"
+    },
+    {
+     "k": "Weapon",
+     "v": "Sword & Shield"
+    },
+    {
+     "k": "Rate",
+     "v": "Petal Bloom handles all kinds of commissions: Monolith exploration, locating missing persons or lost items, and monster subjugation. Rates start at 10,000 Dorra/hour. Kaede also takes personal freelance gigs. Please see her work history for details."
+    }
+   ],
+   "skillsAuto": [
+    {
+     "t": "Ataque normal",
+     "n": "Ember Barrage",
+     "d": "Transforms the short sword to deal DMG multiple times.\nStrike 1: Deals 110% and 120% of ATK as Ignis Auto Attack DMG.\nStrike 2: Deals 135% of ATK as Ignis Auto Attack DMG.\nStrike 3: Deals 143% of ATK as Ignis Auto Attack DMG."
+    },
+    {
+     "t": "Habilidad principal",
+     "n": "Crimson Slam",
+     "d": "Kaede fiercely bashes enemies with her shield, dealing 293% of ATK as AoE Ignis Skill DMG. The hit can trigger Ignis Mark, generating Flamebloom: deals 0% of ATK as AoE Ignis Mark DMG and applies Ember Stamen.\nWhen the shield attack deals DMG, Kaede gains Emberheat.\nAt 2 stacks of Emberheat, her next Main Skill is replaced with Crimson Slam: Blazing.\nWhen casting Crimson Slam: Blazing, Kaede raises her shield, gaining a shield equal to … of Max Base HP that lasts 8s, and fiercely bashes enemies, dealing 585% of ATK as AoE Ignis Skill DMG. She then unleashes Blazing Cleave on enemies, unfolding her greatsword for an all-out strike that deals 315% of ATK as AoE Ignis Auto Attack DMG.\nCasting Crimson Slam: Blazing converts all Emberheat into Searing Flame.",
+     "cd": "4"
+    },
+    {
+     "t": "Habilidad de apoyo",
+     "n": "Ember Sanctuary",
+     "d": "Kaede throws her shield to protect the Main Trekker, applying Sanctuary.\nShe then turns to the Main Trekker's target and unleashes Crimson Lunge, dealing 1200% of ATK as Ignis Auto Attack DMG.\nWhen Sanctuary is active, fires 1 Spark Wheel at the Main Trekker's target every 1.5s, dealing 160% of ATK as Ignis Skill DMG and applying Ignis Mark: Sacred Flame.",
+     "cd": "16"
+    },
+    {
+     "t": "Definitiva",
+     "n": "Wheelspin Wildfire",
+     "d": "Kaede unfolds her shield and hurls it forward, dealing 245% of ATK as Ignis Ultimate DMG to enemies along its path.\nThe shield rapidly grows and drifts slowly onward, dealing 142% of ATK as Ignis Ultimate DMG every 0.5s for 8s.\nKaede then detonates the shield, dealing 377% of ATK as Ignis Ultimate DMG, and fires 4 Wheelblades at random enemies, dealing 120% of ATK as Ignis Ultimate DMG.",
+     "cd": "30"
+    }
+   ],
+   "potentials": [
+    {
+     "g": "Principal",
+     "b": "The shield bash of Crimson Slam (Main Skill) fires 1 bullet. Once it splits, it generates Whirling Hexblades that attack enemies.",
+     "d": "When the shield bash of Crimson Slam (Main Skill) deals DMG, it produces 1 splitting bullet that deals 245% of ATK as Ignis Skill DMG.\nThe bullet quickly splits into 2 Whirling Hexblades that attack the current target, dealing 120% of ATK as Ignis Skill DMG."
+    },
+    {
+     "g": "Principal",
+     "b": "The shield bash of Crimson Slam (Main Skill) deals an additional instance of DMG.",
+     "d": "The shield bash of Crimson Slam (Main Skill) deals an additional instance of 293% of ATK as Ignis Skill DMG.\nThe shield bash of Crimson Slam: Blazing (Enhanced Main Skill) deals an additional instance of 585% of ATK as Ignis Skill DMG."
+    },
+    {
+     "g": "Principal",
+     "b": "Increases Blazing Cleave's attack range and DMG dealt. When Blazing Cleave deals DMG, increases the … of subsequent Blazing Cleaves.",
+     "d": "Increases Blazing Cleave's attack range, dealing 630% of ATK as AoE Ignis Auto Attack DMG.\nWhen Blazing Cleave deals DMG, applies Blaze Brand for 8s, up to 4 stacks. When Blazing Cleave deals DMG to an enemy with Blaze Brand, increases Blazing Cleave's … by … for each stack of Blaze Brand."
+    },
+    {
+     "g": "Principal",
+     "b": "Blazing Cleave strikes 1 additional time. When gaining Searing Flame, increases Kaede's ….",
+     "d": "When Kaede casts Blazing Cleave, she strikes 1 additional time.\nWhen gaining Searing Flame, increases Kaede's … by 20% for 10s."
+    },
+    {
+     "g": "Apoyo",
+     "b": "Increases DMG dealt by Spark Wheel. While Sanctuary is active, grants Whirlblade when Spark Wheel or Whirling Hexblade lands a crit hit.",
+     "d": "Enhances Spark Wheel, dealing 295% x4 of ATK as Ignis Skill DMG.\nWhile Sanctuary is active, grants Kaede 1 stack of Whirlblade when Spark Wheel or Whirling Hexblade lands a crit hit.\nCan gain up to 1 stack of Whirlblade every 0.75s."
+    },
+    {
+     "g": "Apoyo",
+     "b": "After casting Ember Sanctuary (Support Skill), periodically gains Whirlblade.\nWhile Sanctuary is active, upon gaining Whirlblade, fires Whirling Hexblade at the Main Trekker's target and applies Ignis Mark: Sacred Flame.",
+     "d": "After casting Ember Sanctuary (Support Skill), periodically gains Whirlblade, up to 6 stacks.\nWhile Sanctuary is active, each time Kaede gains Whirlblade, she fires a Whirling Hexblade from the Main Trekker at their target, dealing 455% of ATK as Ignis Skill DMG and applying Ignis Mark: Sacred Flame."
+    },
+    {
+     "g": "Apoyo",
+     "b": "For a period of time after casting Ember Sanctuary (Support Skill), Kaede alternates Auto Attacks with Crimson Lunge to assist the Main Trekker's attacks.\nCasting Crimson Lunge increases Kaede's ….",
+     "d": "For a period of time after casting Ember Sanctuary (Support Skill), Kaede assists the Main Trekker's attacks.\nWhile assisting, Kaede alternates the 1st hit of her Auto Attack and Crimson Lunge against enemies.\nEach time Crimson Lunge is cast, increases Kaede's … by 10% for 6s, up to 3 stacks."
+    },
+    {
+     "g": "Apoyo",
+     "b": "When casting Crimson Lunge, Kaede deals an additional instance of DMG.\nIncreases Crimson Lunge's ….",
+     "d": "When casting Crimson Lunge, Kaede unleashes an additional Crimson Lunge, dealing 1200% of ATK as Ignis Auto Attack DMG.\nIncreases Crimson Lunge's … by …."
+    },
+    {
+     "g": "Común",
+     "b": "Casting Wheelspin Wildfire (Ultimate) increases Kaede's ….",
+     "d": "Casting Wheelspin Wildfire (Ultimate) increases Kaede's … by 33% for 10s."
+    },
+    {
+     "g": "Común",
+     "b": "When Wheelspin Wildfire (Ultimate) deals DMG, reduces enemies' Base ATK.",
+     "d": "When Wheelspin Wildfire (Ultimate) deals DMG, reduces enemies' Base ATK by -13.2% for 5s."
+    },
+    {
+     "g": "Común",
+     "b": "While Wheelspin Wildfire (Ultimate) is active, periodically fires Wheelblades at random enemies.",
+     "d": "While Wheelspin Wildfire (Ultimate) is active, fires 4 Wheelblades at random enemies every 2s, dealing 0% of ATK as Ignis Ultimate DMG."
     }
    ]
   },
@@ -5590,6 +5723,28 @@
  ],
  "discos": [
   {
+   "did": 214071,
+   "name": "Welcome Back",
+   "rarity": 5,
+   "element": "Ignis",
+   "wikiUrl": "https://stellasora.miraheze.org/wiki/Welcome_Back",
+   "imageUrl": "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_Welcome_Back.png",
+   "imageAlts": [
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_Welcome_Back.png"
+   ]
+  },
+  {
+   "did": 214070,
+   "name": "Labor of Love",
+   "rarity": 5,
+   "element": "Ignis",
+   "wikiUrl": "https://stellasora.miraheze.org/wiki/Labor_of_Love",
+   "imageUrl": "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_Labor_of_Love.png",
+   "imageAlts": [
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_Labor_of_Love.png"
+   ]
+  },
+  {
    "did": 214069,
    "name": "Emergency Evacuation",
    "rarity": 5,
@@ -6758,6 +6913,60 @@
  ],
  "banners": [
   {
+   "id": 10121,
+   "name": "Upturned Lips in Rosy Glow",
+   "kind": "Personajes",
+   "start": "2026-12-04T12:00:00+08:00",
+   "end": "2026-12-22T10:59:59+08:00",
+   "url": "https://stellasora.miraheze.org/wiki/Upturned_Lips_in_Rosy_Glow/2026-12-03",
+   "img": "https://stellasora.miraheze.org/wiki/Special:FilePath/Banner_Upturned_Lips_in_Rosy_Glow_2026-12-03_EN.png",
+   "imgAlts": [
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Banner_Upturned_Lips_in_Rosy_Glow_2026-12-03_EN.jpg",
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Kaede.png"
+   ],
+   "featured": "Kaede"
+  },
+  {
+   "id": 11114,
+   "name": "Sniper of the Meowverse",
+   "kind": "Personajes",
+   "start": "2026-12-04T12:00:00+08:00",
+   "end": "2026-12-18T10:59:59+08:00",
+   "url": "https://stellasora.miraheze.org/wiki/Sniper_of_the_Meowverse/2026-12-03",
+   "img": "https://stellasora.miraheze.org/wiki/Special:FilePath/Banner_Sniper_of_the_Meowverse_2026-12-03_EN.png",
+   "imgAlts": [
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Banner_Sniper_of_the_Meowverse_2026-12-03_EN.jpg",
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Chaton.png"
+   ],
+   "featured": "Chaton"
+  },
+  {
+   "id": 20121,
+   "name": "This Is ... My One and Only Treasure",
+   "kind": "Discos",
+   "start": "2026-12-04T12:00:00+08:00",
+   "end": "2026-12-22T10:59:59+08:00",
+   "url": "https://stellasora.miraheze.org/wiki/This_Is_..._My_One_and_Only_Treasure/2026-12-03",
+   "img": "https://stellasora.miraheze.org/wiki/Special:FilePath/Banner_This_Is_..._My_One_and_Only_Treasure_2026-12-03_EN.jpg",
+   "imgAlts": [
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Banner_This_Is_..._My_One_and_Only_Treasure_2026-12-03_EN.png"
+   ],
+   "featured": null
+  },
+  {
+   "id": 21114,
+   "name": "Your Heart in Meow Sights",
+   "kind": "Discos",
+   "start": "2026-12-04T12:00:00+08:00",
+   "end": "2026-12-18T10:59:59+08:00",
+   "url": "https://stellasora.miraheze.org/wiki/Your_Heart_in_Meow_Sights/2026-12-03",
+   "img": "https://stellasora.miraheze.org/wiki/Special:FilePath/Banner_Your_Heart_in_Meow_Sights_2026-12-03_EN.jpg",
+   "imgAlts": [
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Banner_Your_Heart_in_Meow_Sights_2026-12-03_EN.png"
+   ],
+   "featured": null
+  },
+  {
    "id": 11143,
    "name": "Silver Shattering the Dark",
    "kind": "Personajes",
@@ -6822,17 +7031,17 @@
    ]
   },
   "discoGacha": {
-   "name": "Beneath Billowing Sails",
+   "name": "Labor of Love",
    "img": [
-    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_Beneath_Billowing_Sails.png",
-    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_Beneath_Billowing_Sails.png"
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_Labor_of_Love.png",
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_Labor_of_Love.png"
    ]
   },
   "discoLibre": {
-   "name": "Emergency Evacuation",
+   "name": "Welcome Back",
    "img": [
-    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_Emergency_Evacuation.png",
-    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_Emergency_Evacuation.png"
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_Welcome_Back.png",
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_Welcome_Back.png"
    ]
   },
   "historiaPersonajes": {
@@ -6844,10 +7053,10 @@
    ]
   },
   "eventos": {
-   "name": "Emergency Evacuation",
+   "name": "Welcome Back",
    "img": [
-    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_Emergency_Evacuation.png",
-    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_Emergency_Evacuation.png"
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_Welcome_Back.png",
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_Welcome_Back.png"
    ]
   },
   "historiaPrincipal": {
@@ -6914,14 +7123,6 @@
   ],
   "eventos": [
    {
-    "name": "To My Dearest You",
-    "url": "https://stellasora.miraheze.org/wiki/To_My_Dearest_You",
-    "img": [
-     "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_Delivered_by_the_Breeze.png",
-     "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_Delivered_by_the_Breeze.png"
-    ]
-   },
-   {
     "name": "Solitary Waltz in Night's Embrace",
     "url": "https://stellasora.miraheze.org/wiki/Solitary_Waltz_in_Night's_Embrace",
     "img": [
@@ -6975,6 +7176,14 @@
     "img": [
      "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_Moment_of_Glory.png",
      "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_Moment_of_Glory.png"
+    ]
+   },
+   {
+    "name": "A Riot of Blooms, A Scent of Sweetbrew",
+    "url": "https://stellasora.miraheze.org/wiki/A_Riot_of_Blooms,_A_Scent_of_Sweetbrew",
+    "img": [
+     "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_Welcome_Back.png",
+     "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_Welcome_Back.png"
     ]
    }
   ],
@@ -7045,5 +7254,5 @@
    }
   ]
  },
- "generado": "2026-12-01T11:23:51+00:00"
+ "generado": "2026-12-04T10:17:48+00:00"
 }
