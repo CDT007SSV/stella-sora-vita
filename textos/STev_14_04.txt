@@ -1,0 +1,147 @@
+# Evento · Sweetness Brewing, Rich as Wine · 4 · Pupple the Puffloon
+# Traduce solo lo que va después de "|". No cambies el número ni lo que está entre [corchetes].
+# Respeta las marcas como ==W==, ==PLAYER_NAME== o ==SEX==.
+
+## Nombres
+N:Hooded Bandit | Hooded Bandit
+N:Panicked Merchant | Panicked Merchant
+N:Pupple | Pupple
+N:Sweetbrew Village Chief | Sweetbrew Village Chief
+N:avg1_121 | Kaede
+N:avg1_123 | Ann
+N:avg1_133 | Nazuka
+N:avg1_156 | Nazuna
+N:avg1_177 | Sylphid
+N:avg2_969 | Wandering Birds Trekker
+N:avg2_970 | Wandering Birds Trekker
+N:avg2_971 | Wandering Birds Trekker
+N:avg2_984 | Soldado Trekker
+N:avg3_100 | Sylar
+N:avg3_1232 | Soldado Trekker
+N:avg3_1311 | SaiLa F
+N:avg3_147 | Residente del Distrito de Oro
+N:avg3_236 | Pupple the Puffloon
+N:avg3_237 | Sweetbrew Village Chief
+N:avg3_999 | ???
+
+## Texto
+0001 [Intro] | Act Four
+0002 [Intro] | Pupple the Puffloon
+0003 [Intro] | After driving off the bandits, you meet Pupple, only to learn from the village chief that it's been suffering from a strange illness for days. To help Pupple, you and Kaede set out for Eaze Village to ask Ann for help.
+0004 [1] | Forget the goods! Run!
+0005 [Panicked Merchant] | B-But...
+0006 [Tú] | They're not worth your life! Go!
+0007 [Panicked Merchant] | G-Got it!
+0008 [Hooded Bandit] | Where'd they dig you up, brat? Get in my way and I'll smash that cute little baby face to pulp!
+0009 [Narración] | Baby face...
+0010 [Tú] | Haha. Appreciate the compliment.
+0011 [Hooded Bandit] | Shut up! O wind of swirling leaves,==W== heed my call and crush my enem—
+0012 [Kaede] | My bad, ==PLAYER_NAME==. Looks like one slipped past me.
+0013 [Hooded Bandit] | Cough... What?!==W== Who are you?! Where is my crew?!
+0014 [Kaede] | Don't worry. You'll join them soon enough.
+0015 [Hooded Bandit] | Huh—
+0016 [Kaede] | Stay still. Twitch, and my shield might slip and hit somewhere you'll regret.
+0017 [Kaede] | Are you alright, ==PLAYER_NAME==?
+0018 [Tú] | ...
+0019 [Kaede] | Aw, your cowlick is all droopy... I bet you're terrified.
+0020 [Tú] | Am I seeing things? Kaede just shield-bashed that bandit into orbit... Is she really Kaede?
+0021 [Kaede] | There, there. It's okay. The bad guys are gone~
+0022 [Tú] | ...
+0023 [Tú] | ... Yep. That's definitely her.
+0024 [Sweetbrew Village Chief] | Boss, Master Kaede...!
+0025 [Tú] | Chief?
+0026 [Sweetbrew Village Chief] | You stepped in right in the nick of time. The villagers are all safe.
+0027 [Kaede] | Please, don't mention it. Keeping everyone safe is what I was hired to do.
+0028 [Sweetbrew Village Chief] | Truth is... Seeing how powerful you two are, I... I have one more favor to ask.
+0029 [Sweetbrew Village Chief] | Not out in the open, though. Follow me.
+0030 [Narración] | We follow the chief back toward the heart of the flower field.
+0031 [???] | Pah?
+0032 [Sweetbrew Village Chief] | Easy there, Pupple. These two protected our home. They're friends.
+0033 [Pupple] | Pah...
+0034 [Tú] | It's huge! Almost as big as Loxy!
+0035 [Kaede] | It's not just its size. It's been nourishing this entire flower field. Its magic power is practically overflowing...
+0036 [Kaede] | Overflowing, yes... But this magic feels...
+0037 [Sylphid] | Turbulent, isn't it?
+0038 [Tú] | Sylphid? Shouldn't you be in a shelter?
+0039 [Sylphid] | With you two around, this is the safest place.
+0040 [Sylphid] | Besides, I can't afford to leave Pupple unattended in this state.
+0041 [Sweetbrew Village Chief] | Is Pupple getting worse?!
+0042 [Kaede] | Pupple is sick? Nobody told me that...
+0043 [Sweetbrew Village Chief] | It started about two years ago.==W== Every so often, Pupple's magic would surge out of control.
+0044 [Sweetbrew Village Chief] | Miss Sylphid always stepped in to stabilize the flow, and Pupple would bounce right back...
+0045 [Sylphid] | But my spells aren't having any effect this time.
+0046 [Sylphid] | The most I can do is sit here and pour everything into holding the surge down.
+0047 [Kaede] | So that's why... Chief, is this what you wanted our help with?
+0048 [Sweetbrew Village Chief] | Master Kaede, Boss... You're both highly skilled Trekkers. Wishing for an Artifact from a Monolith shouldn't be an issue, right?
+0049 [Sweetbrew Village Chief] | Word has it that Boss pulled off a wish that saved United Harvest Philae from the brink!
+0050 [Sweetbrew Village Chief] | So please...
+0051 [Kaede] | Chief?!
+0052 [Sweetbrew Village Chief] | There has to be an Artifact in the Monolith that can cure Pupple! Please, help us!
+0053 [Sweetbrew Village Chief] | If Pupple gets better...==W== I... I...
+0054 [Pupple] | Pah...
+0055 [Tú] | He's severely overestimating what Artifacts and we can actually do...
+0056 [Tú] | ... I'm sorry. I can't give you that guarantee.
+0057 [Tú] | If you want a specific Artifact, you have to fully understand how it works and how it's built before you make the wish.
+0058 [Sweetbrew Village Chief] | Then we study it! We figure it out first, right?!
+0059 [Sylphid] | The study of monsters is practically uncharted territory. Almost no scholars dedicate their lives to it.
+0060 [Sylphid] | On top of that, there's no record of any Artifact capable of treating monsters.
+0061 [Sweetbrew Village Chief] | How can that be...? Without that knowledge... Is it completely hopeless?
+0062 [Sylphid] | No. You might still get the Artifact you want. The odds are just astronomically low, and...
+0063 [Tú] | It would take countless attempts. We don't have that kind of time.
+0064 [Pupple] | Pah...
+0065 [Sweetbrew Village Chief] | So there's really nothing we can do...
+0066 [Tú] | Don't lose heart. We're not out of options.
+0067 [Tú] | Artifacts can't fix everything in life, but that also means you don't always need one to solve a problem.
+0068 [Tú] | What we need is a proper diagnosis.==W== What triggered this magical turbulence in the first place?
+0069 [Sylphid] | I've checked everything and exhausted every method. The only thing left is a direct consultation.
+0070 [Pupple] | Pah?
+0071 [Sylphid] | But since Pupple can't speak, that's a pipe dream...
+0072 [Kaede] | Actually, we might be able to pull it off.
+0073 [Kaede] | When Petal Bloom took a commission in Eaze Village, we met a girl who can communicate with monsters.
+0074 [Kaede] | If we bring her here, we can do that consultation!
+0075 [Tú] | Chief, how long does it take to get to Eaze Village?
+0076 [Sweetbrew Village Chief] | If you take our fastest monster carriage right now, you should make it by dinner...
+0077 [Tú] | All right. We're heading to Eaze Village to find her.
+0078 [Sweetbrew Village Chief] | ...! I'll prep the carriage now! Wait right here!
+0079 [Tú] | ...
+0080 [Kaede] | Hmm? Why the worried look? Relax, I'm coming with you.
+0081 [Tú] | I came here to help Kaede with her problems, and somehow I'm the one getting babysat...
+0082 [Pupple] | Pah, pah!
+0083 [Tú] | Whoa, why are you nudging me?
+0084 [Pupple] | Pah-pah~
+0085 [Tú] | Sorry, buddy. I don't speak Puffloon language...
+0086 [Kaede] | I'm guessing it's saying "thank you."
+0087 [Tú] | Haha, if you say so.
+0088 [Pupple] | Pah-pah~
+0089 [Tú] | And that one probably means, "Thanks for translating, Kaede."
+0090 [Pupple] | Pah-pah~
+0091 [Sylphid] | ...
+0092 [Tú] | And this one is—
+0093 [Sylphid] | "The great Boss is remarkably childish."
+0094 [Tú] | Huh?!
+0095 [Pupple] | Pah-pah-pah~
+0096 [Kaede] | Haha, so you do have a funny bone, Miss Sylphid. Even Pupple is laughing.
+0097 [Sylphid] | Pupple seems to understand us. It's quite fond of people too.
+0098 [Kaede] | Do you think...==W== I could pet it?
+0099 [Pupple] | Pah~
+0100 [Narración] | Kaede asks with soft hesitation, only for Pupple to come bouncing right up to her.
+0101 [Kaede] | Aren't you sweet? Thank you, Pupple. Good Pupple!
+0102 [Pupple] | Pah-pah~
+0103 [Kaede] | ...
+0104 [Kaede] | It feels like...
+0105 [Kaede] | I'm home!
+0106 [Nazuna] | Welcome home, sister! I missed you so much!==W== Come here, let me snuggle!
+0107 [Kaede] | Look at you. You're practically all grown up, Nazuna, and you still want headpats?
+0108 [Nazuna] | Hehe, 'cause your headpats feel nice.
+0109 [Nazuka] | I'm home, sis—ahem.==W== I have returned, Kaede.
+0110 [Kaede] | Hmm? What's with the stiff greeting, Nazuka? No hug for me today?
+0111 [Nazuka] | Th-That's because I got my Trekker license!==W== I'm a proper adult now!
+0112 [Kaede] | Really?! You passed the exam?
+0113 [Nazuka] | ... Yeah. Starting tomorrow, I'm an official Trekker.
+0114 [Nazuka] | Now I can carry my own weight, si—Kaede.==W== You won't have to run yourself ragged with all those odd jobs anymore.
+0115 [Kaede] | ... You really have grown up, Nazuka. I'm so happy for you.
+0116 [Nazuna] | Ugh... Then I'm taking the Trekker exam too! I'm gonna be a proper adult too!
+0117 [Kaede] | You will! Keep working at it, and you're going to make an amazing adult.
+0118 [Narración] | They don't need taking care of anymore. They've all grown up.
+0119 [Narración] | So why am I...
+0120 [Tú] | ... Kaede?

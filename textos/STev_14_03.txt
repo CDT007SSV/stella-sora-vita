@@ -1,0 +1,139 @@
+# Evento · Sweetness Brewing, Rich as Wine · 3 · Ever-Blooming Flower Field
+# Traduce solo lo que va después de "|". No cambies el número ni lo que está entre [corchetes].
+# Respeta las marcas como ==W==, ==PLAYER_NAME== o ==SEX==.
+
+## Nombres
+N:Girl Dressed as a Scholar | Girl Dressed as a Scholar
+N:Inn Receptionist | Inn Receptionist
+N:Sweetbrew Village Chief | Sweetbrew Village Chief
+N:avg1_121 | Kaede
+N:avg1_133 | Nazuka
+N:avg1_134 | Fuyuka
+N:avg1_156 | Nazuna
+N:avg1_177 | Sylphid
+N:avg2_001 | Shrubshrew Thug
+N:avg2_003 | Shrubshrew Grenadier
+N:avg3_100 | Sylar
+N:avg3_1274 | Loong Resident
+N:avg3_1311 | SaiLa F
+N:avg3_143 | Residente
+N:avg3_144 | Residente
+N:avg3_167 | Chica
+N:avg3_168 | Chica
+N:avg3_170 | Chico del Distrito de las Cenizas
+N:avg3_236 | Pupple the Puffloon
+N:avg3_237 | Sweetbrew Village Chief
+
+## Texto
+0001 [Intro] | Act Three
+0002 [Intro] | Ever-Blooming Flower Field
+0003 [Intro] | You and Kaede visit the village's famous flower field. There, you meet Sylphid, a magic expert, and learn the story of the field and Pupple the Puffloon Just then, a gang of bandits enters the village...
+0004 [Inn Receptionist] | I'm terribly sorry, but we're fully booked for tonight.
+0005 [Tú] | Every place is full... Peak shipping season is no joke.
+0006 [Inn Receptionist] | My apologies.==W== We have guests checking out tomorrow, though. I can get you a room then.
+0007 [Tú] | Really? Please hold one for me once it clears.==W== As for tonight... Guess I'll make do somewhere.
+0008 [Kaede] | Huh? ==PLAYER_NAME==?
+0009 [Tú] | Kaede?!
+0010 [Kaede] | Thought you were heading back to the Trekkers' House. What're you still doing out this late?
+0011 [Tú] | Ah, uh...==W== I changed my mind. Staying a few more days. Might as well do some sweetbrew market research.
+0012 [Kaede] | Oh...==W== But judging by that look, you haven't found a bed yet.
+0013 [Tú] | Haha... Well, I'm booked for tomorrow night, at least...
+0014 [Kaede] | Which means you're totally out of luck for tonight, right?
+0015 [Tú] | ... Pretty much.
+0016 [Kaede] | Excuse me, could you give my room to my friend here?
+0017 [Tú] | ... Huh?
+0018 [Inn Receptionist] | Are you sure about that?
+0019 [Kaede] | You came all this way to Sweetbrew Village. I can't let you sleep on the street.
+0020 [Tú] | I appreciate it, but then I'd have a bed and you'd be out in the cold. Where are you supposed to stay?
+0021 [Kaede] | Don't worry. Folks around here are happy to do me a favor or two.
+0022 [Kaede] | Excuse me, is there space in the staff break room?
+0023 [Inn Receptionist] | Yes, there is...
+0024 [Kaede] | Then I'm staying there tonight. And I'm paying full price.
+0025 [Inn Receptionist] | I-I couldn't! If the villagers found out I made Master Kaede sleep in the break room, they'd skin me alive!
+0026 [Kaede] | It's really fine. Don't worry about it. I'm the one putting you on the spot.
+0027 [Tú] | I-I can't agree to that either! I'll just wander around outside and kill time until morning...
+0028 [Kaede] | Out of the question. You came all this way, and you're getting a proper night's sleep. Understood?
+0029 [Tú] | Ugh... There's no talking her out of this.
+0030 [Tú] | All right, I give in...==W== Thanks, Kaede. You really saved me here.
+0031 [Kaede] | Don't mention it. To be honest, I was happy to hear you were staying. Lately, I...
+0032 [Tú] | Lately...?
+0033 [Kaede] | Oh, nothing!
+0034 [Tú] | ...
+0035 [Kaede] | And that's that. Take the room, and get some sleep. Good night!
+0036 [1] | Yeah. Good night...
+0037 [Tú] | That wasn't like Kaede at all. Something is definitely eating at her. Good thing I didn't head back.
+0038 [Tú] | Now then, what's next?
+0039 [Tú] | Hmm? What's this... Chronicles of Sweetbrew Village?
+0040 [Tú] | I blurted out that market research excuse, so I'd better read up before Kaede sees through me. Got time to kill anyway. Let's give it a read.
+0041 [Narración] | Chronicles of Sweetbrew Village: Prologue
+0042 [Narración] | Long ago, a group of wandering brewers arrived in Philae.
+0043 [Narración] | Before them lay a glorious field of flowers, fragrant and picturesque, blessed with a mild climate. Clearly, it was the perfect haven for making sweetbrew.
+0044 [Narración] | And so they stopped traveling and made their home beside the blooms, starting life as humble farmers and building houses brick by brick.
+0045 [Narración] | In time, a village grew, filling bottle after bottle with sweetbrew of every flavor.
+0046 [Narración] | As for that first flower field, the villagers watched over it through generations, preserving it to this very day.
+0047 [Tú] | ... Ah! When did I fall asleep?!
+0048 [1] | Huh? A message from Nazuna.
+0049 [Nazuna] | Found Count Chompchomp! And I finished cleaning my room!
+0050 [Nazuna] | Take good care of Kaede for me!
+0051 [Fuyuka] | Master, I am so sorry! I was cleaning and accidentally sat on a chair and broke it...
+0052 [Fuyuka] | I swear I will have it fixed before Kaede gets back!
+0053 [Fuyuka] | So please don't tell her, okay? I really don't want her to worry...
+0054 [Nazuka] | I am counting on you with Kaede. If you get the chance, help her clear her head.
+0055 [Nazuka] | Don't run yourself ragged either, ==PLAYER_NAME==. Make sure you get some rest.
+0056 [Nazuka] | Cleaning went great on our end. Nazuna and Fuyuka worked their tails off yesterday, so all the backlogged chores are finally done.
+0057 [Tú] | Looks like everyone's really worried about her...
+0058 [Kaede] | ==PLAYER_NAME==, are you up yet?
+0059 [Tú] | Ah, yeah! Be right out!
+0060 [Kaede] | Morning! Sleep well?
+0061 [Tú] | Like a rock, thanks to your room!
+0062 [Tú] | I actually crashed on the couch reading the Chronicles of Sweetbrew Village... She'll never let me live that down. Better keep my mouth shut.
+0063 [Kaede] | So, what are your plans for today?
+0064 [Tú] | Figure I'll walk around and get a feel for the place.
+0065 [Tú] | I'd like to stick to her like glue, but she'd get suspicious if I overdo it...
+0066 [Kaede] | Want to check out the Ever-Blooming Flower Field? I have a few tickets. I could even be your guide.
+0067 [Tú] | Oh! Sounds perfect! Lead the way, Kaede!
+0068 [Kaede] | Heh, didn't expect you to be this excited. Let's head out right after breakfast.
+0069 [Narración] | After breakfast, we head to the village's most famous attraction: the Ever-Blooming Flower Field.
+0070 [1] | So this is the place!
+0071 [Kaede] | Quite the view, isn't it? There's more to this place than its scenery, though.
+0072 [Kaede] | These flowers are the main ingredient for the famous Wildflower Nectar.
+0073 [1] | So this field isn't just the village's roots, but where Wildflower Nectar originated...
+0074 [1] | But what does "Ever-Blooming" mean?
+0075 [Girl Dressed as a Scholar] | Exactly as its name suggests. The flowers in this field never wither, even in the bitter cold and scorching heat...
+0076 [Tú] | And you are...?
+0077 [Sweetbrew Village Chief] | Ho-ho! Master Kaede and the Boss! Good to see you both.
+0078 [Sweetbrew Village Chief] | I'm the Chief of Sweetbrew Village.==W== And this is Sylphid, a specialist in magic.
+0079 [Sweetbrew Village Chief] | Miss Sylphid, allow me to introduce Master Kaede, our Master of Sweetbrew and trusted bodyguard. And beside her is the Boss from United Harvest Philae.
+0080 [Kaede] | Nice to meet you, Miss Sylphid.
+0081 [Sylphid] | An honor, Miss Kaede. And ...==W== the savior of Philae.
+0082 [Tú] | "Savior" is a bit much. You give me too much credit.
+0083 [Sylphid] | ...
+0084 [Tú] | Uh-oh, did I just kill the conversation?
+0085 [Sweetbrew Village Chief] | Haha, allow me to answer Boss's question from earlier.
+0086 [Sweetbrew Village Chief] | To make sense of it, you have to understand Wildflower Nectar.
+0087 [Sweetbrew Village Chief] | In the old days, Wildflower Nectar was hailed as the finest==W== because these flowers only bloomed in spring. So one batch a year.
+0088 [Tú] | So that's how the "shipping season" came to be?
+0089 [Sweetbrew Village Chief] | Precisely. Now that Wildflower Nectar can be produced year-round,==W== shipping season's just a village festival now.
+0090 [Sweetbrew Village Chief] | Wildflower Nectar sells in astonishing numbers, winning "Philae's Finest Sweetbrew" at the Agricultural Fair year after year.
+0091 [Sweetbrew Village Chief] | It all began ten years ago.==W== Some villagers rescued a little Puffloon from a pack of Shrubshrews and brought it back.
+0092 [Sweetbrew Village Chief] | That Puffloon, Pupple, quickly became part of the village. Maybe out of gratitude, it started using its magic to nourish this field.
+0093 [Tú] | Pupple...?
+0094 [Sweetbrew Village Chief] | That's our nickname for it. Pupple's family now.
+0095 [Sweetbrew Village Chief] | Under the villagers' care, Pupple grew massive, far larger than an ordinary Puffloon.
+0096 [Sweetbrew Village Chief] | The magic stored in its body has nourished the field ever since. That's why these flowers stay in bloom all year long without ever withering.
+0097 [Tú] | Wait, this entire field is sustained by a single Puffloon's magic?
+0098 [Sweetbrew Village Chief] | Indeed. We owe it all to Pupple.
+0099 [Kaede] | Curious about Pupple, Boss?
+0100 [Tú] | Yeah... Never heard of a Puffloon with that much magic before.
+0101 [Sylphid] | Want to see it for yourself? We were about to check on Pupple anyway.
+0102 [Sweetbrew Village Chief] | Huh? But right now... Oh well, if Miss Sylphid says so.
+0103 [Sylphid] | What is that noise...?
+0104 [Kaede] | The village alarm! Bandits!
+0105 [Sylphid] | Of all times...
+0106 [Sweetbrew Village Chief] | They must be after the merchants gathered in town! Master Kaede, can you hold the village entrance? I will run through town and evacuate everyone!
+0107 [Kaede] | On it!
+0108 [Tú] | I'm with you!
+0109 [Sylphid] | Oh?
+0110 [Tú] | You're spread too thin. Let me lend a hand.
+0111 [Sweetbrew Village Chief] | Oh, thank you! Head to the entrance with Kaede. Miss Sylphid, get to safety.
+0112 [Sweetbrew Village Chief] | Master Kaede, Boss, everything rests in your hands!
