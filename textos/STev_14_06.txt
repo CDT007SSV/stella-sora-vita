@@ -42,140 +42,140 @@ N:avg3_237 | Sweetbrew Village Chief
 N:avg3_999 | ???
 
 ## Texto
-0001 [Intro] | Act Six
-0002 [Intro] | Give Pupple back!
-0003 [Intro] | With Kaede at peace with herself, you return to Sweetbrew Village, only to find it raided by bandits and both Pupple and Sylphid gone. Kaede follows the magic traces left at the scene and tracks down the gang.
-0004 [Sad Villager] | Pupple... How could this even happen?
-0005 [Anxious Villager] | What do those bandits want with Pupple...? They took Miss Sylphid too...
-0006 [Crying Child] | Waaah! Waaahhh!
-0007 [Narración] | By the time we rush back, a panicked crowd is bottlenecking the village entrance. It's sheer chaos. Neither Pupple nor Sylphid is anywhere in sight.
-0008 [Tú] | Chief, what happened?!
-0009 [Sweetbrew Village Chief] | Boss! It's a disaster...
-0010 [Sweetbrew Village Chief] | Somehow those bandits slipped into the flower field ...==W== and made off with Pupple and Miss Sylphid!
-0011 [Exhausted Guard] | We turned the village upside down, but aside from some footprints at the scene, we've got zero leads.
-0012 [Kaede] | ...==W== It has to be magic.
-0013 [Exhausted Guard] | M-Magic?!
-0014 [Kaede] | Yeah.==W== Someone in their crew knows magic. They might've left traces at the scene.
-0015 [Tú] | Chief, can you take us there?
-0016 [Sweetbrew Village Chief] | Ah... Of course. Right this way!
+0001 [Intro] | Acto Sexto
+0002 [Intro] | ¡Devuélvele a Pupple!
+0003 [Intro] | Con Kaede en paz consigo misma, regresas a Sweetbrew Village, sólo para encontrarla asaltada por bandidos y tanto Pupple como Sylphid han desaparecido. Kaede sigue los rastros mágicos dejados en la escena y rastrea a la pandilla.
+0004 [Sad Villager] | Pupple... ¿Cómo pudo pasar esto?
+0005 [Anxious Villager] | ¿Qué quieren esos bandidos con Pupple...? También se llevaron a la señorita Sylphid...
+0006 [Crying Child] | ¡Guau! ¡Guau!
+0007 [Narración] | Cuando regresamos corriendo, una multitud aterrorizada está atascando la entrada del pueblo. Es puro caos. Ni Pupple ni Sylphid están a la vista.
+0008 [Tú] | Jefe, ¿qué pasó?
+0009 [Sweetbrew Village Chief] | ¡Jefe! Es un desastre...
+0010 [Sweetbrew Village Chief] | De alguna manera esos bandidos se colaron en el campo de flores...==W== ¡Y se fue con Pupple y Miss Sylphid!
+0011 [Exhausted Guard] | Hemos puesto el pueblo patas arriba, pero aparte de algunas huellas en la escena, no tenemos ninguna pista.
+0012 [Kaede] | ...==W== Tiene que ser mágico.
+0013 [Exhausted Guard] | ¡¿M-Magia?!
+0014 [Kaede] | Sí.==W== Alguien de su tripulación sabe magia. Es posible que hayan dejado huellas en el lugar.
+0015 [Tú] | Jefe, ¿puede llevarnos allí?
+0016 [Sweetbrew Village Chief] | Ah... Por supuesto. ¡Por aquí!
 0017 [Kaede] | ...
-0018 [Coco] | Awooo!
-0019 [Ann] | Shh, Coco. Kaede is thinking. Don't interrupt her.
-0020 [Kaede] | Heh heh, it's alright. Coco probably just caught the bandits' scent.
-0021 [Kaede] | Back to business.==W== I found those spell traces we were looking for.
-0022 [Exhausted Guard] | Wait... You don't mean that ultra-rare teleportation magic?!
-0023 [Kaede] | Nothing that advanced. Just standard ventus magic.==W== See the formula etched into the grass over there?
-0024 [Kaede] | Though...==W== Besides Pupple and Miss Sylphid, there are at least two different sets of footprints. That doesn't add up.
-0025 [Tú] | Not even Nazuka can carry that many people at once...==W== Is that what you're thinking, Kaede?
-0026 [Kaede] | Yeah. I can't wrap my head around that part...
-0027 [Ann] | Puffloons can do it! They go poof, puff up, and float right into the sky!==W== Bubble carries me over the forest all the time!
-0028 [Bubble] | Pfft, pfft!
-0029 [Kaede] | Floating on their own...==W== Got it!
-0030 [Kaede] | They used Pupple's floating ability to lift everyone into the air!
-0031 [Kaede] | The ventus magic was only for steering... What do you think,==W== ==PLAYER_NAME==?
-0032 [Tú] | Spot-on deduction, Kaede. I've got nothing to add.
-0033 [Sweetbrew Village Chief] | But Pupple hasn't flown in ages. It shouldn't have been able to travel very far...
-0034 [Ann] | That's right! They only puff up when they are in a hurry. They can't float forever.
-0035 [Kaede] | So...==W== Then they must have had a getaway carriage parked outside the village. One big enough to hold Pupple.
-0036 [Sweetbrew Village Chief] | To haul Pupple and all those people, they'd need a massive monster carriage. There's only one road out there wide enough for that. The main highway to Philae!
-0037 [Cunning Bandit] | Hey! Pick up the pace! The sun's coming up! How are we supposed to slip in during the guard change in broad daylight?!
-0038 [Polite Bandit] | Cap, we're hauling oversized cargo here. I couldn't speed up if I tried.
-0039 [Polite Bandit] | Besides... Don't forget we brought a hostage along with the target.
-0040 [Polite Bandit] | Honestly, it was a bad call. That United Harvest buyer only paid us to snatch the Puffloon. Bring it in alive, or harvest some scales if it dies. No one said anything about kidnapping.
-0041 [Cunning Bandit] | Idiot! You want to leave an eyewitness right at the scene? If word leaks, are you taking the fall?!
-0042 [Polite Bandit] | Hmm...==W== How about just silencing her?
-0043 [Cunning Bandit] | We're poachers, not murderers!==W== Shut up and drive! Once we drop this off in the city, our job is done!
-0044 [Sylphid] | Never imagined my first trip to the city would happen like this...
-0045 [Sylphid] | They probably snatched Pupple to ruin the village's sweetbrew business...
-0046 [Sylphid] | Humans care about nothing but profit. For profit, a major company would even collude with bandits. How ironic.==W== Right, Pupple?
+0018 [Coco] | ¡Auuuu!
+0019 [Ann] | Shh, Coco. Kaede está pensando. No la interrumpas.
+0020 [Kaede] | Je je, está bien. Probablemente Coco simplemente captó el olor de los bandidos.
+0021 [Kaede] | De vuelta al negocio.==W== Encontré esos rastros de hechizos que estábamos buscando.
+0022 [Exhausted Guard] | Espera... ¡¿No te refieres a esa magia de teletransportación ultra rara?!
+0023 [Kaede] | Nada tan avanzado. Sólo magia Ventus estándar.==W== ¿Ves la fórmula grabada en la hierba de allí?
+0024 [Kaede] | Aunque...==W== Además de Pupple y Miss Sylphid, hay al menos dos conjuntos diferentes de huellas. Eso no cuadra.
+0025 [Tú] | Ni siquiera Nazuka puede cargar a tanta gente a la vez...==W== ¿Es eso lo que estás pensando, Kaede?
+0026 [Kaede] | Sí. No puedo entender esa parte...
+0027 [Ann] | ¡Los globos pueden hacerlo! ¡Hacen puf, se hinchan y flotan hacia el cielo!==W== ¡Bubble me lleva por el bosque todo el tiempo!
+0028 [Bubble] | ¡Pfff, pfff!
+0029 [Kaede] | Flotando solos...==W== ¡Entiendo!
+0030 [Kaede] | ¡Usaron la habilidad flotante de Pupple para levantar a todos en el aire!
+0031 [Kaede] | La magia Ventus era sólo para dirigir... ¿Qué piensas?==W== ==PLAYER_NAME==?
+0032 [Tú] | Deducción acertada, Kaede. No tengo nada que agregar.
+0033 [Sweetbrew Village Chief] | Pero Pupple no ha volado desde hace mucho tiempo. No debería haber podido viajar muy lejos...
+0034 [Ann] | ¡Así es! Sólo se hinchan cuando tienen prisa. No pueden flotar para siempre.
+0035 [Kaede] | So...==W== Entonces debieron tener un carruaje de huida estacionado fuera del pueblo. Uno lo suficientemente grande como para albergar a Pupple.
+0036 [Sweetbrew Village Chief] | Para transportar a Pupple y a toda esa gente, necesitarían un enorme carruaje monstruoso. Sólo hay un camino lo suficientemente ancho para eso. ¡La carretera principal a Philae!
+0037 [Cunning Bandit] | ¡Ey! ¡Acelera el ritmo! ¡Está saliendo el sol! ¡¿Cómo se supone que vamos a colarnos durante el cambio de guardia a plena luz del día?!
+0038 [Polite Bandit] | Cap, estamos transportando carga de gran tamaño aquí. No podría acelerar ni aunque lo intentara.
+0039 [Polite Bandit] | Además... No olvides que trajimos un rehén junto con el objetivo.
+0040 [Polite Bandit] | Honestamente, fue una mala decisión. Ese comprador de United Harvest sólo nos pagó para arrebatarnos el Puffloon. Tráelo vivo o recoge algunas escamas si muere. Nadie dijo nada sobre el secuestro.
+0041 [Cunning Bandit] | ¡Estúpido! ¿Quiere dejar un testigo en el lugar de los hechos? Si se filtra la voz, ¿estás cargando con la culpa?
+0042 [Polite Bandit] | Mmm...==W== ¿Qué tal simplemente silenciarla?
+0043 [Cunning Bandit] | ¡Somos cazadores furtivos, no asesinos!==W== ¡Cállate y conduce! Una vez que dejemos esto en la ciudad, ¡nuestro trabajo estará hecho!
+0044 [Sylphid] | Nunca imaginé que mi primer viaje a la ciudad sucedería así...
+0045 [Sylphid] | Probablemente secuestraron a Pupple para arruinar el negocio de cerveza dulce del pueblo...
+0046 [Sylphid] | A los humanos sólo les importan las ganancias. Para obtener ganancias, una empresa importante incluso se confabularía con los bandidos. Qué irónico.==W== ¿Verdad, Pupple?
 0047 [Pupple] | ...
-0048 [Sylphid] | Pupple...?
-0049 [Sylphid] | ... Pupple's condition is worsening. I have to use that spell one more time...
-0050 [Sylphid] | Hurry up, Boss... At this rate, I'm going to collapse first...
-0051 [Tú] | Found it! Tracks from a large monster carriage!
-0052 [Kaede] | This road leads straight to Philae. They're probably trying to slip in under the cover of night.
-0053 [Tú] | A carriage that massive can't move fast.==W== We can still catch them!
-0054 [Kaede] | What's the plan, ==PLAYER_NAME==?
-0055 [Tú] | What do you think, Kaede?
-0056 [Kaede] | Huh? Me?
-0057 [Tú] | I've only been down this road once. You definitely know it better than I do.
-0058 [Kaede] | Well, I do...
-0059 [Pleading Villager] | Master Kaede, please! You fought them before. You're our only hope!
-0060 [Encouraging Villager] | Yeah! You chased them off last time. You can do it again! The whole village believes in you!
-0061 [Kaede] | Everyone...
-0062 [Tú] | I believe in you too, Kaede.
-0063 [Kaede] | Thank you, ==PLAYER_NAME==.
-0064 [Kaede] | Since everyone trusts me this much, I shall take the lead!
-0065 [Sweetbrew Village Chief] | Wonderful! The pursuit team is under your command!
-0066 [Kaede] | We'll need more than just us, though.==W== Can the village spare some hands...?
-0067 [Sweetbrew Village Chief] | Of course! Our young folks and monster carriages are yours to command!
-0068 [Kaede] | Thanks. Anyone who rides monsters, come with me. This road is full of potholes, so carriages will only slow us down.
-0069 [Kaede] | Also, Ann. Can you do me a favor?
-0070 [Ann] | Ann wants to pitch in too!
-0071 [Kaede] | Thank you. Um...==W== Can I ride Coco? Firefangs are fast. I'll take the vanguard.
-0072 [Ann] | No problem! Coco's definitely up to it!==W==
-0073 [Kaede] | And finally, ==PLAYER_NAME==...
-0074 [Tú] | Just say the word~
-0075 [Kaede] | I'd like you to be the liaison between the village guards and me.==W== Also, can you contact Firenze and ask her for a favor?
-0076 [Kaede] | There are no side roads here. Once we catch them in a pincer attack, they'll have nowhere to run.
-0077 [Tú] | Got it. I'll reach out to her.
-0078 [Tú] | Right back to asking Firenze for help... She's definitely going to make me process another mountain of paperwork for this.
-0079 [Kaede] | ...==W== ==PLAYER_NAME==, thank you for believing in me.
-0080 [Tú] | You've thanked me more than enough, Kaede.
-0081 [Kaede] | Heheh, true...==W== But I could never thank you enough.
-0082 [Tú] | Save it for when everyone's back safe. You can tell me all about it over a glass of sweetbrew.
-0083 [Kaede] | It's a promise.==W== Come on, Ann, let's move out!
-0084 [Ann] | Okay! Let's go!
-0085 [Cunning Bandit] | Ugh, it's broad daylight! How much longer till we hit the gates?!
-0086 [Polite Bandit] | Half an hour at this pace.==W== If we can't make it, we'll park halfway, call the buyer out, and make the trade outside the city.
-0087 [Cunning Bandit] | That's a hassle...! Shut up and keep moving!
-0088 [???] | Awooo!
-0089 [Cunning Bandit] | Huh...? Is that a wolf howling—==W==
-0090 [Cunning Bandit] | Cough, cough... Ptui!==W== What the hell?! Which blind fool is jacking our cargo?!
-0091 [Kaede] | Hah... Ironic, coming from a bandit.
-0092 [Cunning Bandit] | You...! You're the woman who sent my crew flying back at the village!
-0093 [Kaede] | Bingo. No prize, though~
-0094 [Cunning Bandit] | So you did catch up!==W== Get 'em!
-0095 [Cunning Bandit] | ... Huh? Where is everyone?! Where'd they go?!
-0096 [Coco] | Awooo!
-0097 [Ann] | Take this!
-0098 [Polite Bandit] | Cap... We can't ... hold them off...!
-0099 [Cunning Bandit] | Tch, a bunch of useless deadbeats!==W== Fine, I'll handle you myself!
-0100 [Cunning Bandit] | O wind...!
-0101 [Kaede] | Chanting? Not giving you the chance.
-0102 [Cunning Bandit] | Ha! Fell for it! Your shield is tangled tight in my Wind Net!
+0048 [Sylphid] | ¿Pupple...?
+0049 [Sylphid] | ... La condición de Pupple está empeorando. Tengo que usar ese hechizo una vez más...
+0050 [Sylphid] | Date prisa, jefe... A este paso, voy a colapsar primero...
+0051 [Tú] | ¡Lo encontré! ¡Huellas de un gran carruaje monstruoso!
+0052 [Kaede] | Este camino lleva directamente a Philae. Probablemente estén intentando colarse al amparo de la noche.
+0053 [Tú] | Un carruaje tan enorme no puede moverse rápido.==W== ¡Aún podemos atraparlos!
+0054 [Kaede] | ¿Cuál es el plan? ==PLAYER_NAME==?
+0055 [Tú] | ¿Qué opinas, Kaede?
+0056 [Kaede] | ¿Eh? ¿A mí?
+0057 [Tú] | Sólo he recorrido este camino una vez. Definitivamente lo sabes mejor que yo.
+0058 [Kaede] | Bueno, yo sí...
+0059 [Pleading Villager] | ¡Maestro Kaede, por favor! Luchaste contra ellos antes. ¡Eres nuestra única esperanza!
+0060 [Encouraging Villager] | ¡Sí! Los ahuyentaste la última vez. ¡Puedes hacerlo de nuevo! ¡Todo el pueblo cree en ti!
+0061 [Kaede] | Todos...
+0062 [Tú] | Yo también creo en ti, Kaede.
+0063 [Kaede] | Gracias, ==PLAYER_NAME==.
+0064 [Kaede] | Ya que todos confían tanto en mí, ¡yo tomaré la iniciativa!
+0065 [Sweetbrew Village Chief] | ¡Maravilloso! ¡El equipo de persecución está bajo tu mando!
+0066 [Kaede] | Sin embargo, necesitaremos más que solo nosotros.==W== ¿Puede el pueblo disponer de algunas manos...?
+0067 [Sweetbrew Village Chief] | ¡Por supuesto! ¡Nuestros jóvenes y carruajes monstruosos están a tus órdenes!
+0068 [Kaede] | Gracias. Cualquiera que monte monstruos, venga conmigo. Esta carretera está llena de baches, por lo que los carruajes sólo nos reducirán la velocidad.
+0069 [Kaede] | Además, Ana. ¿Puedes hacerme un favor?
+0070 [Ann] | ¡Ann también quiere colaborar!
+0071 [Kaede] | Gracias. Eh...==W== ¿Puedo montar a Coco? Los colmillos de fuego son rápidos. Yo tomaré la vanguardia.
+0072 [Ann] | ¡Ningún problema! ¡Coco definitivamente está a la altura!==W==
+0073 [Kaede] | Y finalmente, ==PLAYER_NAME==...
+0074 [Tú] | Solo di la palabra ~
+0075 [Kaede] | Me gustaría que fueras el enlace entre los guardias del pueblo y yo.==W== Además, ¿puedes contactar a Firenze y pedirle un favor?
+0076 [Kaede] | Aquí no hay caminos secundarios. Una vez que los atrapemos en un ataque de pinza, no tendrán adónde huir.
+0077 [Tú] | Entiendo. Me acercaré a ella.
+0078 [Tú] | Volviendo a pedirle ayuda a Firenze... Definitivamente me hará procesar otra montaña de papeleo para esto.
+0079 [Kaede] | ...==W== ==PLAYER_NAME==, gracias por creer en mí.
+0080 [Tú] | Me has agradecido más que suficiente, Kaede.
+0081 [Kaede] | Jejeje, cierto...==W== Pero nunca podría agradecerte lo suficiente.
+0082 [Tú] | Guárdalo para cuando todos estén a salvo. Puedes contarme todo sobre esto con un vaso de cerveza dulce.
+0083 [Kaede] | Es una promesa.==W== ¡Vamos, Ann, vámonos!
+0084 [Ann] | ¡Bueno! ¡Vamos!
+0085 [Cunning Bandit] | ¡Uf, es plena luz del día! ¿Cuánto falta para que lleguemos a las puertas?
+0086 [Polite Bandit] | Media hora a este ritmo.==W== Si no podemos llegar, estacionaremos a mitad de camino, llamaremos al comprador y haremos el trato fuera de la ciudad.
+0087 [Cunning Bandit] | ¡Eso es una molestia...! ¡Cállate y sigue moviéndote!
+0088 [???] | ¡Auuuu!
+0089 [Cunning Bandit] | Eh...? ¿Es un lobo aullando?==W==
+0090 [Cunning Bandit] | Tos, tos... ¡Ptui!==W== ¡¿Qué demonios?! ¿Qué tonto ciego está robando nuestro cargamento?
+0091 [Kaede] | Ja... Irónico, viniendo de un bandido.
+0092 [Cunning Bandit] | Tú...! ¡Tú eres la mujer que envió a mi tripulación a volar de regreso al pueblo!
+0093 [Kaede] | Bingo. Aunque no hay premio ~
+0094 [Cunning Bandit] | ¡Así que te pusiste al día!==W== ¡Consíguelos!
+0095 [Cunning Bandit] | ... ¿Eh? ¿Dónde están todos? ¿Adónde fueron?
+0096 [Coco] | ¡Auuuu!
+0097 [Ann] | ¡Toma esto!
+0098 [Polite Bandit] | Cap... ¡No podemos... detenerlos...!
+0099 [Cunning Bandit] | ¡Tch, un montón de vagabundos inútiles!==W== ¡Bien, te cuidaré yo mismo!
+0100 [Cunning Bandit] | ¡Oh viento...!
+0101 [Kaede] | ¿Cantando? No darte la oportunidad.
+0102 [Cunning Bandit] | ¡Ja! ¡Caí en ello! ¡Tu escudo está enredado en mi Red de Viento!
 0103 [Ann] | Kaede!
-0104 [Kaede] | I'm fine. Don't worry.
-0105 [Kaede] | Looks like ... I'll have to get a little serious.
-0106 [Cunning Bandit] | Huh?!
-0107 [Kaede] | Even if you cry and apologize now, I won't go easy on you.
-0108 [Cunning Bandit] | Wh-What?! How is she pulling the shield back?!
-0109 [Kaede] | Haaahhh!!==W==
-0110 [Kaede] | Phew...==W== That should keep them quiet.
-0111 [Kaede] | Ann, are you hurt?
-0112 [Ann] | Nope, I'm fine!
-0113 [Kaede] | Good.==W== Let's go check on Pupple and Miss Sylphid.
-0114 [Kaede] | Miss Sylphid, you look so pale...!
-0115 [Sylphid] | I'm ... fine... Help Pupple first...
+0104 [Kaede] | Estoy bien. No te preocupes.
+0105 [Kaede] | Parece que... tendré que ponerme un poco serio.
+0106 [Cunning Bandit] | ¡¿Eh?!
+0107 [Kaede] | Incluso si lloras y te disculpas ahora, no seré fácil contigo.
+0108 [Cunning Bandit] | ¡¿Q-Qué?! ¿Cómo está retirando el escudo?
+0109 [Kaede] | ¡¡Haaaaa!!==W==
+0110 [Kaede] | Uf...==W== Eso debería mantenerlos callados.
+0111 [Kaede] | Ann, ¿estás herida?
+0112 [Ann] | ¡No, estoy bien!
+0113 [Kaede] | Bien.==W== Vamos a ver cómo están Pupple y Miss Sylphid.
+0114 [Kaede] | ¡Señorita Sylphid, se ve tan pálida...!
+0115 [Sylphid] | Estoy... bien... Ayuda a Pupple primero...
 0116 [Pupple] | Pah-pah...
-0117 [Kaede] | Ann, can you tell what Pupple is saying?
-0118 [Ann] | It's not saying anything. It must be in so much pain. It's just whimpering...
-0119 [Sylphid] | It was probably startled during the attack... I've been trying to stabilize its magic, but...==W== Cough, cough...!
-0120 [Kaede] | Miss Sylphid?!
-0121 [Sylphid] | I'm fine... I just overtaxed my magic... Let me rest a moment...
-0122 [???] | Squeak... Squeak...
-0123 [Kaede] | What was that sound?!
-0124 [Coco] | Grrr...
-0125 [???] | Squeak!!
-0126 [Kaede] | Are these ... Shrubshrews?
-0127 [Shrubshrew] | Squeak! Squeak, squeak, squeak!! ==W==(This day has finally come, squeak! Give Pupple back to us!)
-0128 [Kaede] | Give it back...? What are you talking about?
-0129 [Shrubshrew] | Squeak! Squeak, squeak!! ==W==(Heh, that guy was our berry gardener and punching bag to begin with, squeak!)
-0130 [Shrubshrew] | Squeak! Squeak, squeak!! ==W==(Until you humans snatched it right out from under us ten years ago, squeak!)
-0131 [Kaede] | Ten years ago...
-0132 [Sweetbrew Village Chief] | It all began ten years ago. Some villagers rescued a little Puffloon from a pack of Shrubshrews and brought it back.
-0133 [Kaede] | Ah! Are you the same Shrubshrews from back then?!
-0134 [Shrubshrew] | Squeak! Squeak, squeak!! (That's right, squeak! And now we're taking back what's ours, squeak!)
+0117 [Kaede] | Ann, ¿puedes decir lo que dice Pupple?
+0118 [Ann] | No dice nada. Debe sentir mucho dolor. Es sólo un gemido...
+0119 [Sylphid] | Probablemente se sobresaltó durante el ataque... He estado tratando de estabilizar su magia, pero...==W== ¡Tos, tos...!
+0120 [Kaede] | ¡¿Señorita Sílfide?!
+0121 [Sylphid] | Estoy bien... Solo exageré mi magia... Déjame descansar un momento...
+0122 [???] | Chirrido... Chirrido...
+0123 [Kaede] | ¡¿Qué fue ese sonido?!
+0124 [Coco] | Grr...
+0125 [???] | ¡¡Chirriador!!
+0126 [Kaede] | ¿Son estas... musarañas arbustivas?
+0127 [Shrubshrew] | ¡Chirrido! ¡¡Chirriar, chirriar, chirriar!! ==W==(¡Este día finalmente ha llegado, chirrido! ¡Devuélvenos a Pupple!)
+0128 [Kaede] | ¿Devolverlo...? ¿De qué estás hablando?
+0129 [Shrubshrew] | ¡Chirrido! ¡¡Chirriar, chirriar!! ==W==(Je, para empezar, ese tipo era nuestro jardinero de bayas y nuestro saco de boxeo, ¡chirrido!)
+0130 [Shrubshrew] | ¡Chirrido! ¡¡Chirriar, chirriar!! ==W==(Hasta que ustedes, los humanos, nos lo arrebataron hace diez años, ¡chirrido!)
+0131 [Kaede] | Hace diez años...
+0132 [Sweetbrew Village Chief] | Todo empezó hace diez años. Unos aldeanos rescataron un pequeño frailecillo de una manada de musarañas y lo trajeron de vuelta.
+0133 [Kaede] | ¡Ah! ¿Son ustedes los mismos Arbustos de aquel entonces?
+0134 [Shrubshrew] | ¡Chirrido! ¡¡Chirriar, chirriar!! (¡Así es, squeak! ¡Y ahora recuperamos lo que es nuestro, squeak!)
 0135 [Pupple] | Pah...
-0136 [Ann] | Pupple says those guys are big meanies!
-0137 [Shrubshrew] | Squeak! Squeak, squeak!! (Who are you calling meanies?! Get 'em, boys! Let's take Pupple back, squeak!)
+0136 [Ann] | ¡Pupple dice que esos tipos son unos malvados!
+0137 [Shrubshrew] | ¡Chirrido! ¡¡Chirriar, chirriar!! (¡¿A quién llamas malvados?! ¡Consíguelos, muchachos! ¡Recuperemos a Pupple, chirrido!)
