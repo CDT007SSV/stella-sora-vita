@@ -3,7 +3,7 @@
 "fuente": "Stella Sora Team Rankings · ZiLenTz",
 "url": "https://docs.google.com/spreadsheets/d/1eGTh38V1VD-1O-yyMBB5gnlZw_ykt-WfFmE0Lg4XS8w/htmlview",
 "kofi": "https://ko-fi.com/zilentz_penguin",
-"generado": "2026-12-03T11:28:52Z",
+"generado": "2026-12-05T17:55:54Z",
 "supuestos": [
 "Discos: C1 para los limitados y del pase de batalla, C6 para los gratuitos (principal y apoyos).",
 "Emblemas: las dos mejores estadísticas (1 rara y 1 genérica), o tres a nivel 70 (2 raras y 1 genérica).",
@@ -201,6 +201,33 @@
 "pct": 0.7599
 },
 {
+"el": "Ignis",
+"team": "Chaton Skill | Psycho - Snapshot [WIP]",
+"dmg": 15166589434.0,
+"s": [
+{
+"n": "Chaton",
+"t": "",
+"r": "DPS"
+},
+{
+"n": "Kaede",
+"t": "",
+"r": "Sub-DPS"
+},
+{
+"n": "Snowish Laru",
+"t": "",
+"r": "Support"
+}
+],
+"auto": "No",
+"guide": "",
+"src": "",
+"code": "",
+"pct": 0.7551
+},
+{
 "el": "Terra",
 "team": "Leafia DPS | Willow [WIP]",
 "dmg": 14877781757.0,
@@ -390,6 +417,33 @@
 "pct": 0.6383
 },
 {
+"el": "Ignis",
+"team": "Chaton Skill | Psycho [WIP]",
+"dmg": 12638824528.0,
+"s": [
+{
+"n": "Chaton",
+"t": "",
+"r": "DPS"
+},
+{
+"n": "Kaede",
+"t": "",
+"r": "Sub-DPS"
+},
+{
+"n": "Snowish Laru",
+"t": "",
+"r": "Support"
+}
+],
+"auto": "Decent",
+"guide": "",
+"src": "",
+"code": "",
+"pct": 0.6292
+},
+{
 "el": "Terra",
 "team": "Leafia DPS | Ridge [WIP]",
 "dmg": 12608286980.0,
@@ -415,6 +469,33 @@
 "src": "",
 "code": "AAAAnAAAAKEAAAB0wYADYAYwBsBsBqGAAGwA",
 "pct": 0.6277
+},
+{
+"el": "Ignis",
+"team": "Chaton Skill | Kaede [WIP]",
+"dmg": 12557255990.0,
+"s": [
+{
+"n": "Chaton",
+"t": "",
+"r": "DPS"
+},
+{
+"n": "Kaede",
+"t": "",
+"r": "Sub-DPS"
+},
+{
+"n": "Flora",
+"t": "T5",
+"r": "Support"
+}
+],
+"auto": "Yes",
+"guide": "",
+"src": "",
+"code": "AAAAcgAAAHkAAAB+MAYk7ADNsAMCAMw2GAGA",
+"pct": 0.6252
 },
 {
 "el": "Umbra",
@@ -445,7 +526,7 @@
 },
 {
 "el": "Ignis",
-"team": "Chaton Skill | Snapshot",
+"team": "Chaton Skill | S. Laru - Snapshot",
 "dmg": 12211882152.0,
 "s": [
 {
@@ -553,7 +634,7 @@
 },
 {
 "el": "Ignis",
-"team": "Fuyuka Ultimate | Crit Fishing",
+"team": "Fuyuka Ultimate | S. Laru - Crit Fishing",
 "dmg": 11547280495.0,
 "s": [
 {
@@ -1063,6 +1144,33 @@
 "src": "",
 "code": "AAAAogAAAGsAAACWzbADYYatiAAAAAAAAAwA",
 "pct": 0.4276
+},
+{
+"el": "Ignis",
+"team": "Chaton Skill | S. Laru - Full Auto",
+"dmg": 8585838698.0,
+"s": [
+{
+"n": "Chaton",
+"t": "",
+"r": "DPS"
+},
+{
+"n": "Snowish Laru",
+"t": "",
+"r": "Support"
+},
+{
+"n": "Flora",
+"t": "T5",
+"r": "Support"
+}
+],
+"auto": "Decent",
+"guide": "",
+"src": "",
+"code": "",
+"pct": 0.4274
 },
 {
 "el": "Lux",
