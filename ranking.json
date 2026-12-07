@@ -3,7 +3,7 @@
 "fuente": "Stella Sora Team Rankings · ZiLenTz",
 "url": "https://docs.google.com/spreadsheets/d/1eGTh38V1VD-1O-yyMBB5gnlZw_ykt-WfFmE0Lg4XS8w/htmlview",
 "kofi": "https://ko-fi.com/zilentz_penguin",
-"generado": "2026-12-06T17:50:14Z",
+"generado": "2026-12-07T22:48:37Z",
 "supuestos": [
 "Discos: C1 para los limitados y del pase de batalla, C6 para los gratuitos (principal y apoyos).",
 "Emblemas: las dos mejores estadísticas (1 rara y 1 genérica), o tres a nivel 70 (2 raras y 1 genérica).",
@@ -147,6 +147,33 @@
 "pct": 0.7927
 },
 {
+"el": "Ignis",
+"team": "Chaton Skill | Kaede | S. Laru - Snapshot",
+"dmg": 15921625402.0,
+"s": [
+{
+"n": "Chaton",
+"t": "",
+"r": "DPS"
+},
+{
+"n": "Kaede",
+"t": "",
+"r": "Sub-DPS"
+},
+{
+"n": "Snowish Laru",
+"t": "",
+"r": "Support"
+}
+],
+"auto": "No",
+"guide": "",
+"src": "",
+"code": "AAAAcgAAAHkAAACeMAYk7ADNsAMCAMIA2AwG",
+"pct": 0.7926
+},
+{
 "el": "Aqua",
 "team": "Allie Skill",
 "dmg": 15564730838.0,
@@ -201,6 +228,33 @@
 "pct": 0.7599
 },
 {
+"el": "Ignis",
+"team": "Chaton Skill | Kaede - Snapshot",
+"dmg": 15175192270.0,
+"s": [
+{
+"n": "Chaton",
+"t": "",
+"r": "DPS"
+},
+{
+"n": "Kaede",
+"t": "",
+"r": "Sub-DPS"
+},
+{
+"n": "Flora",
+"t": "T5",
+"r": "Support"
+}
+],
+"auto": "Decent",
+"guide": "",
+"src": "",
+"code": "AAAAcgAAAHkAAAB+MAYk7ADNsAMCAMw2GAGA",
+"pct": 0.7555
+},
+{
 "el": "Terra",
 "team": "Leafia DPS | Willow [WIP]",
 "dmg": 14877781757.0,
@@ -226,6 +280,33 @@
 "src": "",
 "code": "AAAAnAAAAKEAAACgwYADYAYwBtgABjAAw2IA",
 "pct": 0.7407
+},
+{
+"el": "Ignis",
+"team": "Kaede Skill DPS | Chixia | S. Laru",
+"dmg": 14872583996.0,
+"s": [
+{
+"n": "Chixia",
+"t": "T1+",
+"r": "Support"
+},
+{
+"n": "Kaede",
+"t": "",
+"r": "DPS"
+},
+{
+"n": "Snowish Laru",
+"t": "",
+"r": "Sub-DPS"
+}
+],
+"auto": "No",
+"guide": "",
+"src": "",
+"code": "AAAAjQAAAHkAAACeMAbAjADNsAMMAMOAwAwG",
+"pct": 0.7404
 },
 {
 "el": "Terra",
@@ -256,7 +337,7 @@
 },
 {
 "el": "Ignis",
-"team": "Kaede DPS | S. Laru",
+"team": "Kaede Skill DPS | Flora | S. Laru",
 "dmg": 14535106379.0,
 "s": [
 {
@@ -278,35 +359,8 @@
 "auto": "Decent",
 "guide": "",
 "src": "",
-"code": "",
+"code": "AAAAfgAAAHkAAACeYYbEgYDNsAMAAM2AwAwG",
 "pct": 0.7236
-},
-{
-"el": "Ignis",
-"team": "Chaton Skill | Kaede | S. Laru - Snapshot",
-"dmg": 14360902105.0,
-"s": [
-{
-"n": "Chaton",
-"t": "",
-"r": "DPS"
-},
-{
-"n": "Kaede",
-"t": "",
-"r": "Sub-DPS"
-},
-{
-"n": "Snowish Laru",
-"t": "",
-"r": "Support"
-}
-],
-"auto": "No",
-"guide": "",
-"src": "",
-"code": "AAAAcgAAAHkAAACeMAbE7ADNsAMMAMIBGAwG",
-"pct": 0.7149
 },
 {
 "el": "Lux",
@@ -334,33 +388,6 @@
 "src": "https://docs.google.com/spreadsheets/d/1nzyd93RAaG5jBobIcvdtDz8IsttPG8v5cquUPEqiiKM/edit?gid=1719080092",
 "code": "AAAAogAAAHMAAABrzbADYYbNiAAMAGwIAGAA",
 "pct": 0.7082
-},
-{
-"el": "Ignis",
-"team": "Chaton Skill | Kaede - Snapshot",
-"dmg": 14025472653.0,
-"s": [
-{
-"n": "Chaton",
-"t": "",
-"r": "DPS"
-},
-{
-"n": "Kaede",
-"t": "",
-"r": "Sub-DPS"
-},
-{
-"n": "Flora",
-"t": "T5",
-"r": "Support"
-}
-],
-"auto": "Decent",
-"guide": "",
-"src": "",
-"code": "AAAAcgAAAHkAAAB+MAYk7ADNsAMCAMw2GAGA",
-"pct": 0.6982
 },
 {
 "el": "Terra",
@@ -715,7 +742,7 @@
 },
 {
 "el": "Ignis",
-"team": "Kaede DPS | Kasimira",
+"team": "Kaede Skill DPS | Flora | Kasimira",
 "dmg": 10538298545.0,
 "s": [
 {
