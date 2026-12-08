@@ -3,7 +3,7 @@
 "fuente": "Stella Sora Team Rankings · ZiLenTz",
 "url": "https://docs.google.com/spreadsheets/d/1eGTh38V1VD-1O-yyMBB5gnlZw_ykt-WfFmE0Lg4XS8w/htmlview",
 "kofi": "https://ko-fi.com/zilentz_penguin",
-"generado": "2026-12-07T22:48:37Z",
+"generado": "2026-12-08T21:19:49Z",
 "supuestos": [
 "Discos: C1 para los limitados y del pase de batalla, C6 para los gratuitos (principal y apoyos).",
 "Emblemas: las dos mejores estadísticas (1 rara y 1 genérica), o tres a nivel 70 (2 raras y 1 genérica).",
@@ -255,6 +255,33 @@
 "pct": 0.7555
 },
 {
+"el": "Ignis",
+"team": "Kaede Skill | Flora | S. Laru",
+"dmg": 15132469133.0,
+"s": [
+{
+"n": "Flora",
+"t": "T5",
+"r": "Support"
+},
+{
+"n": "Kaede",
+"t": "",
+"r": "DPS"
+},
+{
+"n": "Snowish Laru",
+"t": "",
+"r": "Sub-DPS"
+}
+],
+"auto": "Decent",
+"guide": "",
+"src": "",
+"code": "AAAAfgAAAHkAAACeYYbEgYDNsAMAAM2AwAwG",
+"pct": 0.7534
+},
+{
 "el": "Terra",
 "team": "Leafia DPS | Willow [WIP]",
 "dmg": 14877781757.0,
@@ -283,7 +310,7 @@
 },
 {
 "el": "Ignis",
-"team": "Kaede Skill DPS | Chixia | S. Laru",
+"team": "Kaede Skill | Chixia | S. Laru [Checking]",
 "dmg": 14872583996.0,
 "s": [
 {
@@ -334,33 +361,6 @@
 "src": "",
 "code": "AAAAnAAAAKEAAACfwYAjYAYwBsBsBjABwGAw",
 "pct": 0.7351
-},
-{
-"el": "Ignis",
-"team": "Kaede Skill DPS | Flora | S. Laru",
-"dmg": 14535106379.0,
-"s": [
-{
-"n": "Flora",
-"t": "T5",
-"r": "Support"
-},
-{
-"n": "Kaede",
-"t": "",
-"r": "DPS"
-},
-{
-"n": "Snowish Laru",
-"t": "",
-"r": "Sub-DPS"
-}
-],
-"auto": "Decent",
-"guide": "",
-"src": "",
-"code": "AAAAfgAAAHkAAACeYYbEgYDNsAMAAM2AwAwG",
-"pct": 0.7236
 },
 {
 "el": "Lux",
@@ -742,7 +742,7 @@
 },
 {
 "el": "Ignis",
-"team": "Kaede Skill DPS | Flora | Kasimira",
+"team": "Kaede Skill | Flora | Kasimira",
 "dmg": 10538298545.0,
 "s": [
 {
@@ -1012,7 +1012,7 @@
 },
 {
 "el": "Lux",
-"team": "Shia DashAA | T3 Minova",
+"team": "Shia AA | T3 Minova",
 "dmg": 9180291489.0,
 "s": [
 {
@@ -1039,7 +1039,7 @@
 },
 {
 "el": "Umbra",
-"team": "Firenze | Otoha Skill",
+"team": "Firenze Skill | Otoha Skill",
 "dmg": 9150214661.0,
 "s": [
 {
@@ -1093,7 +1093,7 @@
 },
 {
 "el": "Umbra",
-"team": "Firenze | Otoha Ultimate",
+"team": "Firenze Skill | Otoha Ultimate",
 "dmg": 8898184243.0,
 "s": [
 {
@@ -1201,7 +1201,7 @@
 },
 {
 "el": "Lux",
-"team": "Shia DashAA",
+"team": "Shia AA",
 "dmg": 8569357483.0,
 "s": [
 {
@@ -1255,7 +1255,7 @@
 },
 {
 "el": "Lux",
-"team": "Shia DashAA | T0 Minova",
+"team": "Shia AA | T0 Minova",
 "dmg": 8107705000.0,
 "s": [
 {
@@ -1390,7 +1390,7 @@
 },
 {
 "el": "Umbra",
-"team": "Otoha DPS | T3 Mistique",
+"team": "Otoha Skill | T3 Mistique",
 "dmg": 7831142021.0,
 "s": [
 {
@@ -1471,7 +1471,7 @@
 },
 {
 "el": "Umbra",
-"team": "Otoha DPS",
+"team": "Otoha Skill",
 "dmg": 7001155749.0,
 "s": [
 {
@@ -1633,7 +1633,7 @@
 },
 {
 "el": "Ventus",
-"team": "Nazuka Solo DPS",
+"team": "Nazuka Skill",
 "dmg": 5086758776.0,
 "s": [
 {
