@@ -3,7 +3,7 @@
 "fuente": "Stella Sora Team Rankings · ZiLenTz",
 "url": "https://docs.google.com/spreadsheets/d/1eGTh38V1VD-1O-yyMBB5gnlZw_ykt-WfFmE0Lg4XS8w/htmlview",
 "kofi": "https://ko-fi.com/zilentz_penguin",
-"generado": "2026-12-08T21:19:49Z",
+"generado": "2026-12-10T00:02:22Z",
 "supuestos": [
 "Discos: C1 para los limitados y del pase de batalla, C6 para los gratuitos (principal y apoyos).",
 "Emblemas: las dos mejores estadísticas (1 rara y 1 genérica), o tres a nivel 70 (2 raras y 1 genérica).",
@@ -256,6 +256,33 @@
 },
 {
 "el": "Ignis",
+"team": "Chaton Skill | Kaede - Auto",
+"dmg": 15148173443.0,
+"s": [
+{
+"n": "Chaton",
+"t": "",
+"r": "DPS"
+},
+{
+"n": "Kaede",
+"t": "",
+"r": "Sub-DPS"
+},
+{
+"n": "Flora",
+"t": "T5",
+"r": "Support"
+}
+],
+"auto": "Yes",
+"guide": "",
+"src": "",
+"code": "AAAAcgAAAHkAAAB+MAYk7ADNsAMCAMw2GAGA",
+"pct": 0.7541
+},
+{
+"el": "Ignis",
 "team": "Kaede Skill | Flora | S. Laru",
 "dmg": 15132469133.0,
 "s": [
@@ -280,6 +307,33 @@
 "src": "",
 "code": "AAAAfgAAAHkAAACeYYbEgYDNsAMAAM2AwAwG",
 "pct": 0.7534
+},
+{
+"el": "Ignis",
+"team": "Kaede Skill | Chixia | S. Laru",
+"dmg": 15088342175.0,
+"s": [
+{
+"n": "Chixia",
+"t": "T1+",
+"r": "Support"
+},
+{
+"n": "Kaede",
+"t": "",
+"r": "DPS"
+},
+{
+"n": "Snowish Laru",
+"t": "",
+"r": "Sub-DPS"
+}
+],
+"auto": "No",
+"guide": "",
+"src": "",
+"code": "AAAAjQAAAHkAAACeMAbAjADNsAMMAMOAwAwG",
+"pct": 0.7512
 },
 {
 "el": "Terra",
@@ -307,33 +361,6 @@
 "src": "",
 "code": "AAAAnAAAAKEAAACgwYADYAYwBtgABjAAw2IA",
 "pct": 0.7407
-},
-{
-"el": "Ignis",
-"team": "Kaede Skill | Chixia | S. Laru [Checking]",
-"dmg": 14872583996.0,
-"s": [
-{
-"n": "Chixia",
-"t": "T1+",
-"r": "Support"
-},
-{
-"n": "Kaede",
-"t": "",
-"r": "DPS"
-},
-{
-"n": "Snowish Laru",
-"t": "",
-"r": "Sub-DPS"
-}
-],
-"auto": "No",
-"guide": "",
-"src": "",
-"code": "AAAAjQAAAHkAAACeMAbAjADNsAMMAMOAwAwG",
-"pct": 0.7404
 },
 {
 "el": "Terra",
@@ -388,6 +415,33 @@
 "src": "https://docs.google.com/spreadsheets/d/1nzyd93RAaG5jBobIcvdtDz8IsttPG8v5cquUPEqiiKM/edit?gid=1719080092",
 "code": "AAAAogAAAHMAAABrzbADYYbNiAAMAGwIAGAA",
 "pct": 0.7082
+},
+{
+"el": "Ignis",
+"team": "Chaton Skill | Kaede | S. Laru - Auto",
+"dmg": 13804114649.0,
+"s": [
+{
+"n": "Chaton",
+"t": "",
+"r": "DPS"
+},
+{
+"n": "Kaede",
+"t": "",
+"r": "Sub-DPS"
+},
+{
+"n": "Snowish Laru",
+"t": "",
+"r": "Support"
+}
+],
+"auto": "Yes",
+"guide": "",
+"src": "",
+"code": "AAAAcgAAAHkAAACeMAYk7ADNsAMCAMIA2AwG",
+"pct": 0.6872
 },
 {
 "el": "Terra",
@@ -714,6 +768,33 @@
 "pct": 0.5665
 },
 {
+"el": "Ignis",
+"team": "Chaton Skill | S. Laru - Auto",
+"dmg": 11250020286.0,
+"s": [
+{
+"n": "Chaton",
+"t": "",
+"r": "DPS"
+},
+{
+"n": "Snowish Laru",
+"t": "",
+"r": "Support"
+},
+{
+"n": "Flora",
+"t": "T5",
+"r": "Support"
+}
+],
+"auto": "Yes",
+"guide": "",
+"src": "",
+"code": "AAAAcgAAAJ4AAAB+MAYk7ADCANgMBswxGBGA",
+"pct": 0.5601
+},
+{
 "el": "Umbra",
 "team": "Karin Ultimate | C1 FE Discs",
 "dmg": 11018228547.0,
@@ -743,7 +824,7 @@
 {
 "el": "Ignis",
 "team": "Kaede Skill | Flora | Kasimira",
-"dmg": 10538298545.0,
+"dmg": 10839924875.0,
 "s": [
 {
 "n": "Flora",
@@ -765,7 +846,34 @@
 "guide": "",
 "src": "",
 "code": "AAAAfgAAAHkAAABsYYbHEYDNsAMAAMGIAB2A",
-"pct": 0.5246
+"pct": 0.5397
+},
+{
+"el": "Ignis",
+"team": "Fuyuka Skill | Kaede",
+"dmg": 10637041576.0,
+"s": [
+{
+"n": "Fuyuka",
+"t": "",
+"r": "Sub-DPS"
+},
+{
+"n": "Kaede",
+"t": "",
+"r": "DPS"
+},
+{
+"n": "Flora",
+"t": "T5",
+"r": "Support"
+}
+],
+"auto": "Yes",
+"guide": "",
+"src": "",
+"code": "AAAAhgAAAHkAAAB+MAbHAgDNsAMMAMwOGAGA",
+"pct": 0.5296
 },
 {
 "el": "Aqua",
