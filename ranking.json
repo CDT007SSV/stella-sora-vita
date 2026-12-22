@@ -3,7 +3,7 @@
 "fuente": "Stella Sora Team Rankings · ZiLenTz",
 "url": "https://docs.google.com/spreadsheets/d/1eGTh38V1VD-1O-yyMBB5gnlZw_ykt-WfFmE0Lg4XS8w/htmlview",
 "kofi": "https://ko-fi.com/zilentz_penguin",
-"generado": "2026-12-20T15:13:42Z",
+"generado": "2026-12-22T16:42:08Z",
 "supuestos": [
 "Discos: C1 para los limitados y del pase de batalla, C6 para los gratuitos (principal y apoyos).",
 "Emblemas: las dos mejores estadísticas (1 rara y 1 genérica), o tres a nivel 70 (2 raras y 1 genérica).",
@@ -93,6 +93,33 @@
 "pct": 0.9501
 },
 {
+"el": "Ventus",
+"team": "S. Nazuna Skill | Eleanor [WIP]",
+"dmg": 17733540996.0,
+"s": [
+{
+"n": "S. Nazuna",
+"t": "",
+"r": "DPS"
+},
+{
+"n": "Eleanor",
+"t": "",
+"r": "Sub-DPS"
+},
+{
+"n": "Ann",
+"t": "T5",
+"r": "Support"
+}
+],
+"auto": "Yes",
+"guide": "",
+"src": "",
+"code": "AAAApgAAAIkAAAB7zbADAAjNgAMMAKGGwAwA",
+"pct": 0.8828
+},
+{
 "el": "Aqua",
 "team": "Allie Mark",
 "dmg": 17323543510.0,
@@ -118,33 +145,6 @@
 "src": "https://docs.google.com/spreadsheets/d/1k_wbHZrPOR9fhxNhLE4k8zvdU9Z1NIUdPV-EoeW_Ec8/edit?gid=1577876630",
 "code": "AAAAiwAAAH8AAACgMAbCYDDMQAANgM2GAAIG",
 "pct": 0.8624
-},
-{
-"el": "Ventus",
-"team": "S. Nazuna | Eleanor [Expectation]",
-"dmg": 16076767676.0,
-"s": [
-{
-"n": "S. Nazuna",
-"t": "",
-"r": "DPS"
-},
-{
-"n": "Eleanor",
-"t": "",
-"r": "Sub-DPS"
-},
-{
-"n": "Ann",
-"t": "T5",
-"r": "Support"
-}
-],
-"auto": "",
-"guide": "",
-"src": "",
-"code": "",
-"pct": 0.8004
 },
 {
 "el": "Aqua",
@@ -199,6 +199,33 @@
 "src": "",
 "code": "AAAAcgAAAHkAAACeMAYk7ADNsAMCAMIA2AwG",
 "pct": 0.7926
+},
+{
+"el": "Ventus",
+"team": "S. Nazuna Ultimate | Eleanor [WIP]",
+"dmg": 15905879043.0,
+"s": [
+{
+"n": "S. Nazuna",
+"t": "",
+"r": "DPS"
+},
+{
+"n": "Eleanor",
+"t": "",
+"r": "Sub-DPS"
+},
+{
+"n": "Ann",
+"t": "T5",
+"r": "Support"
+}
+],
+"auto": "Decent",
+"guide": "",
+"src": "",
+"code": "AAAApgAAAIkAAAB7MAbbAYYwBgMMAKGGwwwA",
+"pct": 0.7919
 },
 {
 "el": "Aqua",
@@ -552,6 +579,33 @@
 "pct": 0.6639
 },
 {
+"el": "Ventus",
+"team": "S. Nazuna | Nazuka [Untested]",
+"dmg": 13300155747.0,
+"s": [
+{
+"n": "S. Nazuna",
+"t": "",
+"r": "DPS"
+},
+{
+"n": "Nazuka",
+"t": "",
+"r": "Sub-DPS"
+},
+{
+"n": "Ann",
+"t": "T5",
+"r": "Support"
+}
+],
+"auto": "",
+"guide": "",
+"src": "",
+"code": "",
+"pct": 0.6621
+},
+{
 "el": "Ignis",
 "team": "Chaton Skill | S. Laru - Snapshot",
 "dmg": 13037757229.0,
@@ -712,33 +766,6 @@
 "src": "https://docs.google.com/spreadsheets/d/1pEBZQcQzUGtndS0rCSL0lsD70MO2aNQQPDeSflA8oXk/edit?gid=892623817",
 "code": "AAAAjwAAAIkAAAB7zEgDDAAwBgNsAGGGwAwA",
 "pct": 0.6004
-},
-{
-"el": "Ventus",
-"team": "S. Nazuna | Nazuka [Expectation]",
-"dmg": 12057575757.0,
-"s": [
-{
-"n": "S. Nazuna",
-"t": "",
-"r": "DPS"
-},
-{
-"n": "Nazuka",
-"t": "",
-"r": "Sub-DPS"
-},
-{
-"n": "Ann",
-"t": "T5",
-"r": "Support"
-}
-],
-"auto": "",
-"guide": "",
-"src": "",
-"code": "",
-"pct": 0.6003
 },
 {
 "el": "Umbra",
@@ -1389,6 +1416,33 @@
 "pct": 0.4266
 },
 {
+"el": "Ventus",
+"team": "Eleanor AA",
+"dmg": 8548021084.0,
+"s": [
+{
+"n": "Canace",
+"t": "T1+",
+"r": "Support"
+},
+{
+"n": "Eleanor",
+"t": "",
+"r": "DPS"
+},
+{
+"n": "Ann",
+"t": "T5",
+"r": "Support"
+}
+],
+"auto": "Yes",
+"guide": "https://youtu.be/VW-t72XSON4",
+"src": "https://docs.google.com/spreadsheets/d/1pEBZQcQzUGtndS0rCSL0lsD70MO2aNQQPDeSflA8oXk/edit?gid=1586330603",
+"code": "AAAAeAAAAIkAAAB7rAbADAAwBhtsAKAGwAwA",
+"pct": 0.4256
+},
+{
 "el": "Aqua",
 "team": "Chitose AA | Teresa",
 "dmg": 8279836096.0,
@@ -1441,33 +1495,6 @@
 "src": "https://docs.google.com/spreadsheets/d/1REZu7ktwmg9DMRUiUofq16FXFw6rfNmh1li0fPTrsmY/edit?gid=527086121",
 "code": "",
 "pct": 0.4036
-},
-{
-"el": "Ventus",
-"team": "Eleanor AA Solo DPS",
-"dmg": 8095009804.0,
-"s": [
-{
-"n": "Canace",
-"t": "T1+",
-"r": "Support"
-},
-{
-"n": "Eleanor",
-"t": "",
-"r": "DPS"
-},
-{
-"n": "Ann",
-"t": "T5",
-"r": "Support"
-}
-],
-"auto": "Yes",
-"guide": "https://youtu.be/VW-t72XSON4",
-"src": "https://docs.google.com/spreadsheets/d/1pEBZQcQzUGtndS0rCSL0lsD70MO2aNQQPDeSflA8oXk/edit?gid=1586330603",
-"code": "AAAAeAAAAIkAAAB7rAAAjAAwBhtsAKAGwAwA",
-"pct": 0.403
 },
 {
 "el": "Lux",
