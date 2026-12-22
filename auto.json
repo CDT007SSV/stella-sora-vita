@@ -2,6 +2,139 @@
  "fuente": "Hiro420/StellaSoraData (GPL-3.0)",
  "personajes": [
   {
+   "cid": 166,
+   "name": "Snowish Nazuna",
+   "rarity": 5,
+   "element": "Ventus",
+   "role": "Vanguard",
+   "wikiUrl": "https://stellasora.miraheze.org/wiki/Snowish_Nazuna",
+   "imageUrl": "https://stellasora.miraheze.org/wiki/Special:FilePath/Snowish_Nazuna.png",
+   "hp": 52791,
+   "atk": 7542,
+   "style": "Collector",
+   "faction": "Petal Bloom",
+   "attack": "Ranged",
+   "names": {
+    "jp": "ナズナ（聖夜）",
+    "kr": "나즈나(이브)",
+    "cn": "小禾（圣夜）"
+   },
+   "va": {
+    "jp": "江原萌依",
+    "cn": "谢莹"
+   },
+   "profile": "Dressed in her Snowish Festival outfit and wielding a staff that summons sweet treats and gifts, Nazuna is ready to shine alongside her companions on stage this snowy night.",
+   "birthday": "March 3rd",
+   "info": [
+    {
+     "k": "Affiliation",
+     "v": "Petal Bloom"
+    },
+    {
+     "k": "Skills",
+     "v": "Claw Machines, \"Solve Case\""
+    },
+    {
+     "k": "Address",
+     "v": "Petal Bloom Camp, Eastern Forest, Philae Outskirts"
+    },
+    {
+     "k": "Experience",
+     "v": "3 years"
+    },
+    {
+     "k": "Weapon",
+     "v": "Sweet Night's Journey"
+    },
+    {
+     "k": "Rate",
+     "v": "Please Contact Kaede"
+    }
+   ],
+   "skillsAuto": [
+    {
+     "t": "Ataque normal",
+     "n": "Surprise from Above",
+     "d": "Summons an object from the sky to attack the target.\nStrike 1: 105% of ATK as Ventus Auto Attack DMG.\nStrike 2: 116% of ATK as Ventus Auto Attack DMG.\nStrike 3: 133% of ATK as Ventus Auto Attack DMG.\nStrike 4: Casts Sherlock Slam to deal 119% of ATK as Ventus Skill DMG."
+    },
+    {
+     "t": "Habilidad principal",
+     "n": "Jingle Bells",
+     "d": "Waves the staff continuously for 3s, firing 2 Snowish Bells at the target every 0.5s. Each bell deals 101% of ATK as Ventus Skill DMG. Then summons Sherlock Slam to deal 581% of ATK as Ventus Skill DMG.\nJingle Bells (Main Skill) can trigger Ventus Mark and create a Blossom, dealing 39.2% of ATK as AoE Ventus Mark DMG.",
+     "cd": "11"
+    },
+    {
+     "t": "Habilidad de apoyo",
+     "n": "Cream Rush",
+     "d": "Snowish Nazuna rides Sherlock forward in a charge, crashing into the target to deal 693% of ATK as AoE Ventus Skill DMG, and creates Cream Domain that lasts for 5s. This effect can only be triggered once per cast. The Cream Domain deals 265% of ATK as AoE Ventus Ultimate DMG every 0.5s.\nCream Rush (Support Skill) can trigger Ventus Mark and create a Blossom, dealing 39.2% of ATK as AoE Ventus Mark DMG.",
+     "cd": "12"
+    },
+    {
+     "t": "Definitiva",
+     "n": "Cake Waltz",
+     "d": "Snowish Nazuna and Sherlock make a strawberry cake, granting the Main Trekker Sweet Time for 10s. While Sweet Time is active, fires 2 Cream Missiles at the target every 0.5s, each dealing 169% of ATK as AoE Ventus Ultimate DMG.\nCake Waltz (Ultimate) can trigger Ventus Mark and create a Blossom, dealing 39.2% of ATK as AoE Ventus Mark DMG.",
+     "cd": "40"
+    }
+   ],
+   "potentials": [
+    {
+     "g": "Principal",
+     "b": "Increases the staff-waving duration of the Main Skill. Reduces the firing interval of Snowish Bells. Increases Snowish Nazuna's Skill Crit Rate.",
+     "d": "Increases the staff-waving duration of Jingle Bells (Main Skill) by 4.5s and reduces the interval between each Snowish Bell fired by 35%. Increases Snowish Nazuna's Skill Crit Rate by 15%."
+    },
+    {
+     "g": "Principal",
+     "b": "When a Snowish Bell deals DMG to the Main Trekker's target, there is a chance to cast Sherlock Slam. While casting the Main Skill, increases the number of Snowish Bells fired with each attack, and increases Snowish Nazuna's Skill Crit Rate.",
+     "d": "When a Snowish Bell deals DMG to the Main Trekker's target, there is a 15% chance to cast Sherlock Slam, dealing 581% of ATK as Ventus Skill DMG. This can be triggered once per second. While casting Jingle Bells (Main Skill), increases the number of Snowish Bells fired with each attack by 1, and increases Snowish Nazuna's Skill Crit Rate by 20%."
+    },
+    {
+     "g": "Principal",
+     "b": "When Snowish Nazuna gains the Sweet Time effect, increases its duration. When Cream Missiles deal DMG to the Main Trekker's target, triggers Sweet Pincer Attack and Ventus Mark.",
+     "d": "When Snowish Nazuna gains the Sweet Time effect, extends its duration to 20s. When Cream Missiles deal DMG to the Main Trekker's target 6 times, casts Sweet Pincer Attack to deal 378% of ATK as Ventus Ultimate DMG and triggers Ventus Mark. This effect can only be triggered once every 0.7s."
+    },
+    {
+     "g": "Principal",
+     "b": "When other Ventus Trekkers deal DMG, reduces the Cooldown of Cake Waltz (Ultimate). While Sweet Time is active, increases the number of Cream Missiles launched per fire. Snowish Nazuna gains increased … and Ultimate Crit Rate while under the effect of Sweet Time.",
+     "d": "When other Ventus Trekkers deal DMG, reduces the Ultimate Cooldown of Cake Waltz by 2s. This effect can be triggered once every 2s. While Sweet Time is active, increases the number of Cream Missiles launched per fire by 1. While Snowish Nazuna is under the effect of Sweet Time, her … is increased by 30%, and her Ultimate Crit Rate is increased by 24%."
+    },
+    {
+     "g": "Apoyo",
+     "b": "Increases the number of charge strikes of the Support Skill.",
+     "d": "Increases the number of charge strikes of Cream Rush (Support Skill) by 3."
+    },
+    {
+     "g": "Apoyo",
+     "b": "When the Support Skill's charge strikes deal DMG to the Main Trekker's target, casts Sherlock Tour and triggers Ventus Mark.",
+     "d": "When Cream Rush (Support Skill)'s charge strikes deal DMG to the Main Trekker's target, casts Sherlock Tour, dealing 231% of ATK as Ventus Skill DMG and triggers Ventus Mark."
+    },
+    {
+     "g": "Apoyo",
+     "b": "Increases the duration of Cream Domain.",
+     "d": "Increases the duration of Cream Domain by 5s."
+    },
+    {
+     "g": "Apoyo",
+     "b": "When the Main Trekker deals DMG to targets within Cream Domain, triggers Cream Splash and triggers Ventus Mark.",
+     "d": "When the Main Trekker deals DMG to targets within Cream Domain, triggers Cream Splash, dealing 205% of ATK as AoE Ventus Ultimate DMG and triggers Ventus Mark. This effect can only be triggered once per second."
+    },
+    {
+     "g": "Común",
+     "b": "Increases the Attack Range of the Cream Missiles fired by the Ultimate. Increases Snowish Nazuna's ….",
+     "d": "Increases the Attack Range of the Cream Missiles fired by Cake Waltz (Ultimate). Increases Snowish Nazuna's … by 22%."
+    },
+    {
+     "g": "Común",
+     "b": "Increases Snowish Nazuna's Skill Crit Rate. Increases her Base ATK while her Ultimate is on cooldown.",
+     "d": "Increases Snowish Nazuna's Skill Crit Rate by 8%. Increases her Base ATK by 19.8% while Cake Waltz (Ultimate) is on cooldown."
+    },
+    {
+     "g": "Común",
+     "b": "When casting the Ultimate, increases Snowish Nazuna's Base ATK.",
+     "d": "When casting Cake Waltz (Ultimate), increases Snowish Nazuna's Base ATK by 35.2% for 30s."
+    }
+   ]
+  },
+  {
    "cid": 162,
    "name": "Firstlight Noya",
    "rarity": 5,
@@ -3790,7 +3923,7 @@
     {
      "t": "Habilidad de apoyo",
      "n": "Ember Sanctuary",
-     "d": "Kaede throws her shield to protect the Main Trekker, applying Sanctuary.\nShe then turns to the Main Trekker's target and unleashes Crimson Lunge, dealing 1200% of ATK as Ignis Auto Attack DMG.\nWhen Sanctuary is active, fires 1 Spark Wheel at the Main Trekker's target every 1.5s, dealing 160% of ATK as Ignis Skill DMG and applying Ignis Mark: Sacred Flame.",
+     "d": "Kaede throws her shield to protect the Main Trekker, applying Sanctuary.\nShe then turns to the Main Trekker's target and unleashes Crimson Lunge, dealing 1200% of ATK as Ignis Auto Attack DMG.\nWhile Sanctuary is active, fires 1 Spark Wheel at the Main Trekker's target every 1.5s, dealing 160% of ATK as Ignis Skill DMG and inflicting Ignis Mark: Sacred Flame.",
      "cd": "16"
     },
     {
@@ -3828,8 +3961,8 @@
     },
     {
      "g": "Apoyo",
-     "b": "After casting Ember Sanctuary (Support Skill), periodically gains Whirlblade.\nWhile Sanctuary is active, upon gaining Whirlblade, fires Whirling Hexblade at the Main Trekker's target and applies Ignis Mark: Sacred Flame.",
-     "d": "After casting Ember Sanctuary (Support Skill), periodically gains Whirlblade, up to 6 stacks.\nWhile Sanctuary is active, each time Kaede gains Whirlblade, she fires a Whirling Hexblade from the Main Trekker at their target, dealing 455% of ATK as Ignis Skill DMG and applying Ignis Mark: Sacred Flame."
+     "b": "After casting Ember Sanctuary (Support Skill), periodically gains Whirlblade.\nWhile Sanctuary is active, upon gaining Whirlblade, fires Whirling Hexblade at the Main Trekker's target and inflicts Ignis Mark: Sacred Flame.",
+     "d": "After casting Ember Sanctuary (Support Skill), gains 1 stack of Whirlblade per second, up to 6 stacks.\nWhile Sanctuary is active, each time Kaede gains Whirlblade, she fires a Whirling Hexblade from the Main Trekker at their target, dealing 455% of ATK as Ignis Skill DMG and inflicting Ignis Mark: Sacred Flame."
     },
     {
      "g": "Apoyo",
@@ -5242,12 +5375,12 @@
     {
      "t": "Ataque normal",
      "n": "Blooming Shadows",
-     "d": "Swings the cane to strike multiple times.\nStrike 1: 88% of ATK as Umbra Auto Attack DMG.\nStrike 2: 46.4% of ATK as Umbra Auto Attack DMG.\nStrike 3: 19.5% x5 of ATK as Umbra Auto Attack DMG.\nStrike 4: 103% and 107% of ATK as Umbra Auto Attack DMG.\nWhen there is no Shadow Clone present, the 2nd hit of the Auto Attack summons 1 Shadow Clone.\nThe 4th hit of the Auto Attack commands all Shadow Clones to sprint strike, dealing 150% of ATK as Umbra Minion DMG."
+     "d": "Swings the cane to strike multiple times.\nStrike 1: 88% of ATK as Umbra Auto Attack DMG.\nStrike 2: 46.4% of ATK as Umbra Auto Attack DMG.\nStrike 3: 19.5% x5 of ATK as Umbra Auto Attack DMG.\nStrike 4: 103% and 107% of ATK as Umbra Auto Attack DMG.\nWhen there is no Shadow Clone present, the 2nd hit of the Auto Attack summons 1 Shadow Clone.\nThe 4th hit of the Auto Attack commands all Shadow Clones to sprint strike, dealing 240% of ATK as Umbra Minion DMG."
     },
     {
      "t": "Habilidad principal",
      "n": "Elegant Parade",
-     "d": "Unleashes combo slashes with the cane sword, dealing 304% x3 of ATK as Umbra Skill DMG. When casting the Main Skill, summons 1 Shadow Clone and orders all Shadow Clones to unleash combo slashes, dealing 113.1% x3 of ATK as Umbra Minion DMG. It can be cast 2 times initially.\nElegant Parade (Main Skill) and Shadow Clones can trigger Umbra Mark, dealing 125% of ATK as Umbra Mark DMG and inflicting Dark Burn.",
+     "d": "Unleashes combo slashes with the cane sword, dealing 304% x3 of ATK as Umbra Skill DMG. When casting the Main Skill, summons 1 Shadow Clone and orders all Shadow Clones to unleash combo slashes, dealing 181% x3 of ATK as Umbra Minion DMG. It can be cast 2 times initially.\nElegant Parade (Main Skill) and Shadow Clones can trigger Umbra Mark, dealing 125% of ATK as Umbra Mark DMG and inflicting Dark Burn.",
      "cd": "6"
     },
     {
@@ -5266,23 +5399,23 @@
    "potentials": [
     {
      "g": "Principal",
-     "b": "The Main Skill deals additional damage.",
-     "d": "When casting Elegant Parade (Main Skill), Firenze deals an additional 152% x3 of ATK as AoE Umbra Skill DMG."
+     "b": "The Main Skill deals additional damage. Casting Elegant Parade (Main Skill) grants Super Armor.",
+     "d": "When casting Elegant Parade (Main Skill), Firenze deals an additional 236% x3 of ATK as AoE Umbra Skill DMG. Firenze gains Super Armor when casting Elegant Parade (Main Skill)."
     },
     {
      "g": "Principal",
-     "b": "When Firenze's Main Skill deals DMG for a certain number of times, she creates a domain that deals continuous AoE DMG and boosts her ….",
-     "d": "After Firenze's Elegant Parade (Main Skill) deals DMG 6 times, it creates a domain for 7s, dealing 188% of ATK as AoE Umbra Skill DMG every 0.5s and increases Firenze's … by 5%. The domain's DMG can trigger Umbra Mark."
+     "b": "When Firenze's Main Skill deals DMG for a certain number of times, she creates a domain that deals continuous AoE DMG and boosts her … and Base DEF.",
+     "d": "After Firenze's Elegant Parade (Main Skill) deals DMG 6 times, it creates a domain for 7s. When active, it deals 265% of ATK as AoE Umbra Skill DMG every 0.5s, and increases Firenze's … by 45% and Base DEF by 110. The domain's DMG can trigger Umbra Mark."
     },
     {
      "g": "Principal",
      "b": "Firenze automatically summons Shadow Clones. When casting the Main Skill, increases the number of Shadow Clones summoned.",
-     "d": "Firenze generates 1 Shadow Clone every 5s.\nWhen casting Elegant Parade (Main Skill), increases the number of Shadow Clones summoned by 1."
+     "d": "Firenze generates 1 Shadow Clone every 4s.\nWhen casting Elegant Parade (Main Skill), increases the number of Shadow Clones summoned by 1."
     },
     {
      "g": "Principal",
      "b": "Upon vanishing, Firenze's Shadow Clones will explode, dealing AoE DMG. The max limit of Shadow Clones increases for every other Umbra Trekker in the squad.",
-     "d": "Upon vanishing, Firenze's Shadow Clones will explode, dealing 327% of ATK as AoE Umbra Minion DMG.\nThe max limit of Shadow Clones increases by 1 for every other Umbra Trekker in the squad."
+     "d": "Upon vanishing, Firenze's Shadow Clones will explode, dealing 523% of ATK as AoE Umbra Minion DMG.\nThe max limit of Shadow Clones increases by 1 for every other Umbra Trekker in the squad."
     },
     {
      "g": "Apoyo",
@@ -5723,14 +5856,36 @@
  ],
  "discos": [
   {
+   "did": 214073,
+   "name": "Curtain Call",
+   "rarity": 5,
+   "element": "Ventus",
+   "wikiUrl": "https://stellasora.miraheze.org/wiki/Curtain_Call",
+   "imageUrl": "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_Curtain_Call.png",
+   "imageAlts": [
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_Curtain_Call.png"
+   ]
+  },
+  {
+   "did": 214072,
+   "name": "Starlight in My Palm",
+   "rarity": 5,
+   "element": "Ventus",
+   "wikiUrl": "https://stellasora.miraheze.org/wiki/Starlight_in_My_Palm",
+   "imageUrl": "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_Starlight_in_My_Palm.png",
+   "imageAlts": [
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_Starlight_in_My_Palm.png"
+   ]
+  },
+  {
    "did": 214071,
-   "name": "Welcome Back",
+   "name": "Welcome Home",
    "rarity": 5,
    "element": "Ignis",
-   "wikiUrl": "https://stellasora.miraheze.org/wiki/Welcome_Back",
-   "imageUrl": "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_Welcome_Back.png",
+   "wikiUrl": "https://stellasora.miraheze.org/wiki/Welcome_Home",
+   "imageUrl": "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_Welcome_Home.png",
    "imageAlts": [
-    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_Welcome_Back.png"
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_Welcome_Home.png"
    ]
   },
   {
@@ -5786,6 +5941,39 @@
    "imageUrl": "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_My_Guiding_Star.png",
    "imageAlts": [
     "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_My_Guiding_Star.png"
+   ]
+  },
+  {
+   "did": 214065,
+   "name": "Destined to Arrive",
+   "rarity": 5,
+   "element": "Terra",
+   "wikiUrl": "https://stellasora.miraheze.org/wiki/Destined_to_Arrive",
+   "imageUrl": "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_Destined_to_Arrive.png",
+   "imageAlts": [
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_Destined_to_Arrive.png"
+   ]
+  },
+  {
+   "did": 214064,
+   "name": "Apex of Darkness",
+   "rarity": 5,
+   "element": "Ignis",
+   "wikiUrl": "https://stellasora.miraheze.org/wiki/Apex_of_Darkness",
+   "imageUrl": "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_Apex_of_Darkness.png",
+   "imageAlts": [
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_Apex_of_Darkness.png"
+   ]
+  },
+  {
+   "did": 214063,
+   "name": "Exit to Summer",
+   "rarity": 5,
+   "element": "Ventus",
+   "wikiUrl": "https://stellasora.miraheze.org/wiki/Exit_to_Summer",
+   "imageUrl": "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_Exit_to_Summer.png",
+   "imageAlts": [
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_Exit_to_Summer.png"
    ]
   },
   {
@@ -6086,6 +6274,28 @@
    ]
   },
   {
+   "did": 214035,
+   "name": "The Maritime Hunt",
+   "rarity": 5,
+   "element": "Aqua",
+   "wikiUrl": "https://stellasora.miraheze.org/wiki/The_Maritime_Hunt",
+   "imageUrl": "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_The_Maritime_Hunt.png",
+   "imageAlts": [
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_The_Maritime_Hunt.png"
+   ]
+  },
+  {
+   "did": 214034,
+   "name": "The Audience",
+   "rarity": 5,
+   "element": "Umbra",
+   "wikiUrl": "https://stellasora.miraheze.org/wiki/The_Audience",
+   "imageUrl": "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_The_Audience.png",
+   "imageAlts": [
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_The_Audience.png"
+   ]
+  },
+  {
    "did": 214033,
    "name": "Dancing with the Bones",
    "rarity": 5,
@@ -6171,6 +6381,17 @@
    "imageUrl": "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_Sword_Against_Stream.png",
    "imageAlts": [
     "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_Sword_Against_Stream.png"
+   ]
+  },
+  {
+   "did": 214025,
+   "name": "Right On Your Heels",
+   "rarity": 5,
+   "element": "Lux",
+   "wikiUrl": "https://stellasora.miraheze.org/wiki/Right_On_Your_Heels",
+   "imageUrl": "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_Right_On_Your_Heels.png",
+   "imageAlts": [
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_Right_On_Your_Heels.png"
    ]
   },
   {
@@ -6913,6 +7134,59 @@
  ],
  "banners": [
   {
+   "id": 10166,
+   "name": "Let Sweet Lights Brighten Your Night!",
+   "kind": "Personajes",
+   "start": "2026-12-22T12:00:00+08:00",
+   "end": "2027-01-12T10:59:59+08:00",
+   "url": "https://stellasora.miraheze.org/wiki/Let_Sweet_Lights_Brighten_Your_Night%21/2026-12-21",
+   "img": "https://stellasora.miraheze.org/wiki/Special:FilePath/Banner_Let_Sweet_Lights_Brighten_Your_Night%21_2026-12-21_EN.png",
+   "imgAlts": [
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Banner_Let_Sweet_Lights_Brighten_Your_Night%21_2026-12-21_EN.jpg"
+   ],
+   "featured": null
+  },
+  {
+   "id": 11130,
+   "name": "Heartfelt Messages, Delivered on Time",
+   "kind": "Personajes",
+   "start": "2026-12-22T12:00:00+08:00",
+   "end": "2027-01-05T10:59:59+08:00",
+   "url": "https://stellasora.miraheze.org/wiki/Heartfelt_Messages%2C_Delivered_on_Time/2026-12-21",
+   "img": "https://stellasora.miraheze.org/wiki/Special:FilePath/Banner_Heartfelt_Messages%2C_Delivered_on_Time_2026-12-21_EN.png",
+   "imgAlts": [
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Banner_Heartfelt_Messages%2C_Delivered_on_Time_2026-12-21_EN.jpg",
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Donna.png"
+   ],
+   "featured": "Donna"
+  },
+  {
+   "id": 20166,
+   "name": "Catch the Brightest Snowish Star!",
+   "kind": "Discos",
+   "start": "2026-12-22T12:00:00+08:00",
+   "end": "2027-01-12T10:59:59+08:00",
+   "url": "https://stellasora.miraheze.org/wiki/Catch_the_Brightest_Snowish_Star%21/2026-12-21",
+   "img": "https://stellasora.miraheze.org/wiki/Special:FilePath/Banner_Catch_the_Brightest_Snowish_Star%21_2026-12-21_EN.jpg",
+   "imgAlts": [
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Banner_Catch_the_Brightest_Snowish_Star%21_2026-12-21_EN.png"
+   ],
+   "featured": null
+  },
+  {
+   "id": 21130,
+   "name": "Joy Sets Sail, Wishes Aloft",
+   "kind": "Discos",
+   "start": "2026-12-22T12:00:00+08:00",
+   "end": "2027-01-05T10:59:59+08:00",
+   "url": "https://stellasora.miraheze.org/wiki/Joy_Sets_Sail%2C_Wishes_Aloft/2026-12-21",
+   "img": "https://stellasora.miraheze.org/wiki/Special:FilePath/Banner_Joy_Sets_Sail%2C_Wishes_Aloft_2026-12-21_EN.jpg",
+   "imgAlts": [
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Banner_Joy_Sets_Sail%2C_Wishes_Aloft_2026-12-21_EN.png"
+   ],
+   "featured": null
+  },
+  {
    "id": 10121,
    "name": "Upturned Lips in Rosy Glow",
    "kind": "Personajes",
@@ -6969,40 +7243,40 @@
  ],
  "portadas": {
   "personaje": {
-   "name": "Firstlight Noya",
+   "name": "Snowish Nazuna",
    "img": [
-    "https://stellasora.miraheze.org/wiki/Special:FilePath/Firstlight_Noya_awakened_02.png",
-    "https://stellasora.miraheze.org/wiki/Special:FilePath/Firstlight_Noya_awakened.png",
-    "https://stellasora.miraheze.org/wiki/Special:FilePath/Firstlight_Noya.png"
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Snowish_Nazuna_awakened_02.png",
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Snowish_Nazuna_awakened.png",
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Snowish_Nazuna.png"
    ]
   },
   "discoGacha": {
-   "name": "Labor of Love",
+   "name": "Starlight in My Palm",
    "img": [
-    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_Labor_of_Love.png",
-    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_Labor_of_Love.png"
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_Starlight_in_My_Palm.png",
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_Starlight_in_My_Palm.png"
    ]
   },
   "discoLibre": {
-   "name": "Welcome Back",
+   "name": "Curtain Call",
    "img": [
-    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_Welcome_Back.png",
-    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_Welcome_Back.png"
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_Curtain_Call.png",
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_Curtain_Call.png"
    ]
   },
   "historiaPersonajes": {
-   "name": "Firstlight Noya",
+   "name": "Snowish Nazuna",
    "img": [
-    "https://stellasora.miraheze.org/wiki/Special:FilePath/Firstlight_Noya_Memory_Snapshot.png",
-    "https://stellasora.miraheze.org/wiki/Special:FilePath/Firstlight_Noya_awakened_02.png",
-    "https://stellasora.miraheze.org/wiki/Special:FilePath/Firstlight_Noya.png"
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Snowish_Nazuna_Memory_Snapshot.png",
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Snowish_Nazuna_awakened_02.png",
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Snowish_Nazuna.png"
    ]
   },
   "eventos": {
-   "name": "Welcome Back",
+   "name": "Curtain Call",
    "img": [
-    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_Welcome_Back.png",
-    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_Welcome_Back.png"
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_Curtain_Call.png",
+    "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_Curtain_Call.png"
    ]
   },
   "historiaPrincipal": {
@@ -7069,14 +7343,6 @@
   ],
   "eventos": [
    {
-    "name": "Solitary Waltz in Night's Embrace",
-    "url": "https://stellasora.miraheze.org/wiki/Solitary_Waltz_in_Night's_Embrace",
-    "img": [
-     "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_Phantom_of_the_Banquet.png",
-     "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_Phantom_of_the_Banquet.png"
-    ]
-   },
-   {
     "name": "Framing the Feelings Unseen",
     "url": "https://stellasora.miraheze.org/wiki/Framing_the_Feelings_Unseen",
     "img": [
@@ -7128,8 +7394,16 @@
     "name": "A Riot of Blooms, A Scent of Sweetbrew",
     "url": "https://stellasora.miraheze.org/wiki/A_Riot_of_Blooms,_A_Scent_of_Sweetbrew",
     "img": [
-     "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_Welcome_Back.png",
-     "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_Welcome_Back.png"
+     "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_Welcome_Home.png",
+     "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_Welcome_Home.png"
+    ]
+   },
+   {
+    "name": "Snowy Night Duel: Suspect X on the Enchanted Stage",
+    "url": "https://stellasora.miraheze.org/wiki/Snowy_Night_Duel:_Suspect_X_on_the_Enchanted_Stage",
+    "img": [
+     "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_Curtain_Call.png",
+     "https://stellasora.miraheze.org/wiki/Special:FilePath/Disc_icon_Curtain_Call.png"
     ]
    }
   ],
@@ -7200,5 +7474,5 @@
    }
   ]
  },
- "generado": "2026-12-18T15:45:09+00:00"
+ "generado": "2026-12-22T16:43:54+00:00"
 }
