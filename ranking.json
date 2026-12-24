@@ -3,7 +3,7 @@
 "fuente": "Stella Sora Team Rankings · ZiLenTz",
 "url": "https://docs.google.com/spreadsheets/d/1eGTh38V1VD-1O-yyMBB5gnlZw_ykt-WfFmE0Lg4XS8w/htmlview",
 "kofi": "https://ko-fi.com/zilentz_penguin",
-"generado": "2026-12-22T16:42:08Z",
+"generado": "2026-12-24T16:26:56Z",
 "supuestos": [
 "Discos: C1 para los limitados y del pase de batalla, C6 para los gratuitos (principal y apoyos).",
 "Emblemas: las dos mejores estadísticas (1 rara y 1 genérica), o tres a nivel 70 (2 raras y 1 genérica).",
@@ -93,33 +93,6 @@
 "pct": 0.9501
 },
 {
-"el": "Ventus",
-"team": "S. Nazuna Skill | Eleanor [WIP]",
-"dmg": 17733540996.0,
-"s": [
-{
-"n": "S. Nazuna",
-"t": "",
-"r": "DPS"
-},
-{
-"n": "Eleanor",
-"t": "",
-"r": "Sub-DPS"
-},
-{
-"n": "Ann",
-"t": "T5",
-"r": "Support"
-}
-],
-"auto": "Yes",
-"guide": "",
-"src": "",
-"code": "AAAApgAAAIkAAAB7zbADAAjNgAMMAKGGwAwA",
-"pct": 0.8828
-},
-{
 "el": "Aqua",
 "team": "Allie Mark",
 "dmg": 17323543510.0,
@@ -145,6 +118,33 @@
 "src": "https://docs.google.com/spreadsheets/d/1k_wbHZrPOR9fhxNhLE4k8zvdU9Z1NIUdPV-EoeW_Ec8/edit?gid=1577876630",
 "code": "AAAAiwAAAH8AAACgMAbCYDDMQAANgM2GAAIG",
 "pct": 0.8624
+},
+{
+"el": "Ventus",
+"team": "S. Nazuna Skill | Eleanor",
+"dmg": 16572313488.0,
+"s": [
+{
+"n": "S. Nazuna",
+"t": "",
+"r": "DPS"
+},
+{
+"n": "Eleanor",
+"t": "",
+"r": "Sub-DPS"
+},
+{
+"n": "Ann",
+"t": "T5",
+"r": "Support"
+}
+],
+"auto": "Yes",
+"guide": "",
+"src": "",
+"code": "AAAApgAAAIkAAAB7zbADAAnNgAMMAKGGwIwA",
+"pct": 0.825
 },
 {
 "el": "Aqua",
@@ -221,7 +221,7 @@
 "r": "Support"
 }
 ],
-"auto": "Decent",
+"auto": "Yes",
 "guide": "",
 "src": "",
 "code": "AAAApgAAAIkAAAB7MAbbAYYwBgMMAKGGwwwA",
@@ -579,33 +579,6 @@
 "pct": 0.6639
 },
 {
-"el": "Ventus",
-"team": "S. Nazuna | Nazuka [Untested]",
-"dmg": 13300155747.0,
-"s": [
-{
-"n": "S. Nazuna",
-"t": "",
-"r": "DPS"
-},
-{
-"n": "Nazuka",
-"t": "",
-"r": "Sub-DPS"
-},
-{
-"n": "Ann",
-"t": "T5",
-"r": "Support"
-}
-],
-"auto": "",
-"guide": "",
-"src": "",
-"code": "",
-"pct": 0.6621
-},
-{
 "el": "Ignis",
 "team": "Chaton Skill | S. Laru - Snapshot",
 "dmg": 13037757229.0,
@@ -631,6 +604,33 @@
 "src": "https://docs.google.com/spreadsheets/d/15w0ab_tYKt-6F-ktgALwlzFWTCNOux9921wxsFgkUwU/edit?gid=1620869090",
 "code": "AAAAcgAAAJ4AAAB+MAYE7AbCARgMBmwwGGGA",
 "pct": 0.6491
+},
+{
+"el": "Ventus",
+"team": "S. Nazuna Skill | Nazuka",
+"dmg": 12968376935.0,
+"s": [
+{
+"n": "S. Nazuna",
+"t": "",
+"r": "DPS"
+},
+{
+"n": "Nazuka",
+"t": "",
+"r": "Sub-DPS"
+},
+{
+"n": "Ann",
+"t": "T5",
+"r": "Support"
+}
+],
+"auto": "Yes",
+"guide": "",
+"src": "",
+"code": "AAAApgAAAIUAAAB7zbADAAkwACNsAKGGwIwA",
+"pct": 0.6456
 },
 {
 "el": "Ventus",
@@ -982,6 +982,33 @@
 "src": "https://docs.google.com/spreadsheets/d/1tUKganHflc3phmsBRn5jQFUueuNy7u7YOrM5So5XT1E/edit?gid=1971715024",
 "code": "",
 "pct": 0.5134
+},
+{
+"el": "Ventus",
+"team": "S. Nazuna Skill | Canace",
+"dmg": 10309908222.0,
+"s": [
+{
+"n": "S. Nazuna",
+"t": "",
+"r": "DPS"
+},
+{
+"n": "Canace",
+"t": "T1+",
+"r": "Support"
+},
+{
+"n": "Ann",
+"t": "T5",
+"r": "Support"
+}
+],
+"auto": "Yes",
+"guide": "",
+"src": "",
+"code": "AAAApgAAAHgAAAB7zbADAAmsAABgAKGGwIwA",
+"pct": 0.5133
 },
 {
 "el": "Terra",
