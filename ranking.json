@@ -3,7 +3,7 @@
 "fuente": "Stella Sora Team Rankings · ZiLenTz",
 "url": "https://docs.google.com/spreadsheets/d/1eGTh38V1VD-1O-yyMBB5gnlZw_ykt-WfFmE0Lg4XS8w/htmlview",
 "kofi": "https://ko-fi.com/zilentz_penguin",
-"generado": "2026-12-24T16:26:56Z",
+"generado": "2026-12-26T15:40:13Z",
 "supuestos": [
 "Discos: C1 para los limitados y del pase de batalla, C6 para los gratuitos (principal y apoyos).",
 "Emblemas: las dos mejores estadísticas (1 rara y 1 genérica), o tres a nivel 70 (2 raras y 1 genérica).",
@@ -121,8 +121,35 @@
 },
 {
 "el": "Ventus",
+"team": "S. Nazuna Ultimate | Eleanor - C6 FE",
+"dmg": 16785364157.0,
+"s": [
+{
+"n": "S. Nazuna",
+"t": "",
+"r": "DPS"
+},
+{
+"n": "Eleanor",
+"t": "",
+"r": "Sub-DPS"
+},
+{
+"n": "Ann",
+"t": "T5",
+"r": "Support"
+}
+],
+"auto": "Decent",
+"guide": "",
+"src": "",
+"code": "AAAApgAAAIkAAAB7MAbbAYYwBgMcAKGGwIwA",
+"pct": 0.8356
+},
+{
+"el": "Ventus",
 "team": "S. Nazuna Skill | Eleanor",
-"dmg": 16572313488.0,
+"dmg": 16699768704.0,
 "s": [
 {
 "n": "S. Nazuna",
@@ -143,8 +170,8 @@
 "auto": "Yes",
 "guide": "",
 "src": "",
-"code": "AAAApgAAAIkAAAB7zbADAAnNgAMMAKGGwIwA",
-"pct": 0.825
+"code": "AAAApgAAAIkAAAB7zbADAAjNiAMMAKGGwIwA",
+"pct": 0.8314
 },
 {
 "el": "Aqua",
@@ -199,33 +226,6 @@
 "src": "",
 "code": "AAAAcgAAAHkAAACeMAYk7ADNsAMCAMIA2AwG",
 "pct": 0.7926
-},
-{
-"el": "Ventus",
-"team": "S. Nazuna Ultimate | Eleanor [WIP]",
-"dmg": 15905879043.0,
-"s": [
-{
-"n": "S. Nazuna",
-"t": "",
-"r": "DPS"
-},
-{
-"n": "Eleanor",
-"t": "",
-"r": "Sub-DPS"
-},
-{
-"n": "Ann",
-"t": "T5",
-"r": "Support"
-}
-],
-"auto": "Yes",
-"guide": "",
-"src": "",
-"code": "AAAApgAAAIkAAAB7MAbbAYYwBgMMAKGGwwwA",
-"pct": 0.7919
 },
 {
 "el": "Aqua",
@@ -444,6 +444,33 @@
 "pct": 0.7351
 },
 {
+"el": "Ventus",
+"team": "S. Nazuna Ultimate | Nazuka - C6 FE",
+"dmg": 14724520985.0,
+"s": [
+{
+"n": "S. Nazuna",
+"t": "",
+"r": "DPS"
+},
+{
+"n": "Nazuka",
+"t": "",
+"r": "Sub-DPS"
+},
+{
+"n": "Ann",
+"t": "T5",
+"r": "Support"
+}
+],
+"auto": "Decent",
+"guide": "",
+"src": "",
+"code": "AAAApgAAAIUAAAB7MAbbAEYwACNsAKGGwIwA",
+"pct": 0.733
+},
+{
 "el": "Lux",
 "team": "Noya Skill | Sprint Tech",
 "dmg": 14224914975.0,
@@ -469,6 +496,33 @@
 "src": "https://docs.google.com/spreadsheets/d/1nzyd93RAaG5jBobIcvdtDz8IsttPG8v5cquUPEqiiKM/edit?gid=1719080092",
 "code": "AAAAogAAAHMAAABrzbADYYbNiAAMAGwIAGAA",
 "pct": 0.7082
+},
+{
+"el": "Ventus",
+"team": "S. Nazuna Ultimate | Eleanor - C1 FE",
+"dmg": 14206608054.0,
+"s": [
+{
+"n": "S. Nazuna",
+"t": "",
+"r": "DPS"
+},
+{
+"n": "Eleanor",
+"t": "",
+"r": "Sub-DPS"
+},
+{
+"n": "Ann",
+"t": "T5",
+"r": "Support"
+}
+],
+"auto": "Decent",
+"guide": "",
+"src": "",
+"code": "AAAApgAAAIkAAAB7MAbbAYYwBgMcAKGGwIwA",
+"pct": 0.7073
 },
 {
 "el": "Ignis",
@@ -685,6 +739,33 @@
 "src": "",
 "code": "AAAAnAAAAKEAAAB0wYADYAYwBsBsBqGAAGwA",
 "pct": 0.6277
+},
+{
+"el": "Ventus",
+"team": "S. Nazuna Ultimate | Nazuka - C1 FE",
+"dmg": 12450350960.0,
+"s": [
+{
+"n": "S. Nazuna",
+"t": "",
+"r": "DPS"
+},
+{
+"n": "Nazuka",
+"t": "",
+"r": "Sub-DPS"
+},
+{
+"n": "Ann",
+"t": "T5",
+"r": "Support"
+}
+],
+"auto": "Decent",
+"guide": "",
+"src": "",
+"code": "AAAApgAAAIUAAAB7MAbbAEYwACNsAKGGwIwA",
+"pct": 0.6198
 },
 {
 "el": "Umbra",
