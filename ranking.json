@@ -3,7 +3,7 @@
 "fuente": "Stella Sora Team Rankings · ZiLenTz",
 "url": "https://docs.google.com/spreadsheets/d/1eGTh38V1VD-1O-yyMBB5gnlZw_ykt-WfFmE0Lg4XS8w/htmlview",
 "kofi": "https://ko-fi.com/zilentz_penguin",
-"generado": "2026-12-26T15:40:13Z",
+"generado": "2026-12-27T16:06:36Z",
 "supuestos": [
 "Discos: C1 para los limitados y del pase de batalla, C6 para los gratuitos (principal y apoyos).",
 "Emblemas: las dos mejores estadísticas (1 rara y 1 genérica), o tres a nivel 70 (2 raras y 1 genérica).",
@@ -121,6 +121,33 @@
 },
 {
 "el": "Ventus",
+"team": "S. Nazuna Skill | Eleanor",
+"dmg": 17190456572.0,
+"s": [
+{
+"n": "S. Nazuna",
+"t": "",
+"r": "DPS"
+},
+{
+"n": "Eleanor",
+"t": "",
+"r": "Sub-DPS"
+},
+{
+"n": "Ann",
+"t": "T5",
+"r": "Support"
+}
+],
+"auto": "Yes",
+"guide": "",
+"src": "",
+"code": "AAAApgAAAIkAAAB7zbADAAnDsAMMAKGGwAwA",
+"pct": 0.8558
+},
+{
+"el": "Ventus",
 "team": "S. Nazuna Ultimate | Eleanor - C6 FE",
 "dmg": 16785364157.0,
 "s": [
@@ -145,33 +172,6 @@
 "src": "",
 "code": "AAAApgAAAIkAAAB7MAbbAYYwBgMcAKGGwIwA",
 "pct": 0.8356
-},
-{
-"el": "Ventus",
-"team": "S. Nazuna Skill | Eleanor",
-"dmg": 16699768704.0,
-"s": [
-{
-"n": "S. Nazuna",
-"t": "",
-"r": "DPS"
-},
-{
-"n": "Eleanor",
-"t": "",
-"r": "Sub-DPS"
-},
-{
-"n": "Ann",
-"t": "T5",
-"r": "Support"
-}
-],
-"auto": "Yes",
-"guide": "",
-"src": "",
-"code": "AAAApgAAAIkAAAB7zbADAAjNiAMMAKGGwIwA",
-"pct": 0.8314
 },
 {
 "el": "Aqua",
@@ -1088,7 +1088,7 @@
 "auto": "Yes",
 "guide": "",
 "src": "",
-"code": "AAAApgAAAHgAAAB7zbADAAmsAABgAKGGwIwA",
+"code": "AAAApgAAAIkAAAB7zbADAAnDsAMMAKGGwAwA",
 "pct": 0.5133
 },
 {
