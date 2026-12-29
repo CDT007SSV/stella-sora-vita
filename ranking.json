@@ -3,7 +3,7 @@
 "fuente": "Stella Sora Team Rankings · ZiLenTz",
 "url": "https://docs.google.com/spreadsheets/d/1eGTh38V1VD-1O-yyMBB5gnlZw_ykt-WfFmE0Lg4XS8w/htmlview",
 "kofi": "https://ko-fi.com/zilentz_penguin",
-"generado": "2026-12-28T19:58:50Z",
+"generado": "2026-12-29T17:12:32Z",
 "supuestos": [
 "Discos: C1 para los limitados y del pase de batalla, C6 para los gratuitos (principal y apoyos).",
 "Emblemas: las dos mejores estadísticas (1 rara y 1 genérica), o tres a nivel 70 (2 raras y 1 genérica).",
@@ -11,6 +11,33 @@
 ]
 },
 "equipos": [
+{
+"el": "Ventus",
+"team": "S. Nazuna Skill *based on Survey [STC]",
+"dmg": 20845972447.0,
+"s": [
+{
+"n": "S. Nazuna",
+"t": "",
+"r": "DPS"
+},
+{
+"n": "Eleanor",
+"t": "",
+"r": "Sub-DPS"
+},
+{
+"n": "Ann",
+"t": "T5",
+"r": "Support"
+}
+],
+"auto": "Yes",
+"guide": "",
+"src": "",
+"code": "",
+"pct": 1.0
+},
 {
 "el": "Terra",
 "team": "Gerie Mark | Leafia",
@@ -36,7 +63,7 @@
 "guide": "https://youtu.be/4ah4Zdbo3LM",
 "src": "https://docs.google.com/spreadsheets/d/1rh9cJqr7GpNPOH_WJkS86zRMwrwYmT6EwlP9Nh-GJ98/edit?gid=1791763844",
 "code": "AAAAnAAAAJUAAAChwYAHbAZgADsMAM2wAAwA",
-"pct": 1.0
+"pct": 0.9636
 },
 {
 "el": "Terra",
@@ -63,7 +90,7 @@
 "guide": "",
 "src": "https://docs.google.com/spreadsheets/d/1rh9cJqr7GpNPOH_WJkS86zRMwrwYmT6EwlP9Nh-GJ98/edit?gid=389818416",
 "code": "AAAAnAAAAJUAAABrYYEHbAZgADsMAMGAAGAG",
-"pct": 0.9777
+"pct": 0.9421
 },
 {
 "el": "Terra",
@@ -90,7 +117,7 @@
 "guide": "",
 "src": "https://docs.google.com/spreadsheets/d/1rh9cJqr7GpNPOH_WJkS86zRMwrwYmT6EwlP9Nh-GJ98/edit?gid=1209688485",
 "code": "AAAAnAAAAJUAAACfwYAHbAZgADsMAJGAAGww",
-"pct": 0.9501
+"pct": 0.9155
 },
 {
 "el": "Aqua",
@@ -117,7 +144,7 @@
 "guide": "https://youtu.be/laefwrwHgoU?si=z0y79Uck0Z26K5tu",
 "src": "https://docs.google.com/spreadsheets/d/1k_wbHZrPOR9fhxNhLE4k8zvdU9Z1NIUdPV-EoeW_Ec8/edit?gid=1577876630",
 "code": "AAAAiwAAAH8AAACgMAbCYDDMQAANgM2GAAIG",
-"pct": 0.8624
+"pct": 0.831
 },
 {
 "el": "Ventus",
@@ -144,7 +171,7 @@
 "guide": "https://youtu.be/8CK30oPLB5o",
 "src": "",
 "code": "AAAApgAAAIkAAAB7zbADAAnDsAMMAKGGwAwA",
-"pct": 0.8558
+"pct": 0.8246
 },
 {
 "el": "Ventus",
@@ -171,7 +198,7 @@
 "guide": "",
 "src": "",
 "code": "AAAApgAAAIkAAAB7MAbbAYYwBgMcAKGGwIwA",
-"pct": 0.8356
+"pct": 0.8052
 },
 {
 "el": "Aqua",
@@ -198,7 +225,7 @@
 "guide": "https://youtu.be/laefwrwHgoU?si=z0y79Uck0Z26K5tu",
 "src": "https://docs.google.com/spreadsheets/d/1k_wbHZrPOR9fhxNhLE4k8zvdU9Z1NIUdPV-EoeW_Ec8/edit?gid=1368668356",
 "code": "AAAAiwAAAIIAAACgMAbCYDDNgAQMAM2GAAIG",
-"pct": 0.7927
+"pct": 0.7638
 },
 {
 "el": "Ignis",
@@ -225,7 +252,7 @@
 "guide": "https://youtu.be/m4DS2nEtXQM",
 "src": "",
 "code": "AAAAcgAAAHkAAACeMAYk7ADNsAMCAMIA2AwG",
-"pct": 0.7926
+"pct": 0.7638
 },
 {
 "el": "Aqua",
@@ -252,7 +279,7 @@
 "guide": "",
 "src": "https://docs.google.com/spreadsheets/d/1k_wbHZrPOR9fhxNhLE4k8zvdU9Z1NIUdPV-EoeW_Ec8/edit?gid=463256762",
 "code": "AAAAiwAAAIIAAACgzTADAAbNgAQMADAGwBwG",
-"pct": 0.7749
+"pct": 0.7467
 },
 {
 "el": "Aqua",
@@ -279,7 +306,7 @@
 "guide": "https://youtu.be/igxGeWp5PsY?si=UpogR2Enw_n8igKN",
 "src": "https://docs.google.com/spreadsheets/d/1kjYdH3b4khB8aiF2jlItvgSjG9Gw6GXKf84ZJSGGufM/edit?gid=1318543766",
 "code": "AAAAkAAAAGsAAACgkAgjDDDBhgRgAM22AAAG",
-"pct": 0.7599
+"pct": 0.7322
 },
 {
 "el": "Ignis",
@@ -306,7 +333,7 @@
 "guide": "https://youtu.be/m4DS2nEtXQM",
 "src": "https://docs.google.com/spreadsheets/d/14avbtRz_xjz8eTSlyT9I1SFu9YKo3xH1nKc7DD-6h3s/",
 "code": "AAAAcgAAAHkAAAB+MAYk7ADNsAMCAMw2GAGA",
-"pct": 0.7555
+"pct": 0.728
 },
 {
 "el": "Ignis",
@@ -333,7 +360,7 @@
 "guide": "https://youtu.be/m4DS2nEtXQM",
 "src": "",
 "code": "AAAAcgAAAHkAAAB+MAYk7ADNsAMCAMw2GAGA",
-"pct": 0.7541
+"pct": 0.7267
 },
 {
 "el": "Ignis",
@@ -360,7 +387,7 @@
 "guide": "https://youtu.be/m4DS2nEtXQM",
 "src": "https://docs.google.com/spreadsheets/d/1999OOUh42GAhI5WgKmndOgzM0L7ymXygzvlLNt9r_0c/",
 "code": "AAAAfgAAAHkAAACeYYbEgYDNsAMAAM2AwAwG",
-"pct": 0.7534
+"pct": 0.7259
 },
 {
 "el": "Ignis",
@@ -387,7 +414,7 @@
 "guide": "https://youtu.be/m4DS2nEtXQM",
 "src": "",
 "code": "AAAAjQAAAHkAAACeMAbAjADNsAMMAMOAwAwG",
-"pct": 0.7512
+"pct": 0.7238
 },
 {
 "el": "Terra",
@@ -414,7 +441,7 @@
 "guide": "",
 "src": "",
 "code": "AAAAnAAAAKEAAACgwYADYAYwBtgABjAAw2IA",
-"pct": 0.7407
+"pct": 0.7137
 },
 {
 "el": "Terra",
@@ -441,7 +468,7 @@
 "guide": "",
 "src": "",
 "code": "AAAAnAAAAKEAAACfwYAjYAYwBsBsBjABwGAw",
-"pct": 0.7351
+"pct": 0.7083
 },
 {
 "el": "Ventus",
@@ -468,7 +495,7 @@
 "guide": "",
 "src": "",
 "code": "AAAApgAAAIUAAAB7MAbbAEYwACNsAKGGwIwA",
-"pct": 0.733
+"pct": 0.7063
 },
 {
 "el": "Lux",
@@ -495,7 +522,7 @@
 "guide": "",
 "src": "https://docs.google.com/spreadsheets/d/1nzyd93RAaG5jBobIcvdtDz8IsttPG8v5cquUPEqiiKM/edit?gid=1719080092",
 "code": "AAAAogAAAHMAAABrzbADYYbNiAAMAGwIAGAA",
-"pct": 0.7082
+"pct": 0.6824
 },
 {
 "el": "Ventus",
@@ -522,7 +549,7 @@
 "guide": "",
 "src": "",
 "code": "AAAApgAAAIkAAAB7MAbbAYYwBgMcAKGGwIwA",
-"pct": 0.7073
+"pct": 0.6815
 },
 {
 "el": "Ignis",
@@ -549,7 +576,7 @@
 "guide": "https://youtu.be/m4DS2nEtXQM",
 "src": "",
 "code": "AAAAcgAAAHkAAACeMAYk7ADNsAMCAMIA2AwG",
-"pct": 0.6872
+"pct": 0.6622
 },
 {
 "el": "Terra",
@@ -576,7 +603,7 @@
 "guide": "",
 "src": "",
 "code": "AAAAnAAAAKEAAACfwYADYAYwBsBsBp2AAGAw",
-"pct": 0.679
+"pct": 0.6543
 },
 {
 "el": "Lux",
@@ -603,7 +630,7 @@
 "guide": "https://youtu.be/iWnTY4vn6-w?si=bHSAOyDNGz8N7e10",
 "src": "https://docs.google.com/spreadsheets/d/1bEBF7P5C0XG2pX1P4l-brJ3tTfj2y5wVuDaVWHzUxz0/edit?gid=1224946512",
 "code": "AAAAogAAAHMAAABrzbADYYbNiAAMAGwIAGAA",
-"pct": 0.6744
+"pct": 0.6499
 },
 {
 "el": "Aqua",
@@ -630,7 +657,7 @@
 "guide": "https://youtu.be/-Vkt1cRSjuk?si=YCUkFgtaGk1uJghh",
 "src": "https://docs.google.com/spreadsheets/d/1kjYdH3b4khB8aiF2jlItvgSjG9Gw6GXKf84ZJSGGufM/edit?gid=2068972113",
 "code": "",
-"pct": 0.6639
+"pct": 0.6398
 },
 {
 "el": "Ignis",
@@ -657,7 +684,7 @@
 "guide": "",
 "src": "https://docs.google.com/spreadsheets/d/15w0ab_tYKt-6F-ktgALwlzFWTCNOux9921wxsFgkUwU/edit?gid=1620869090",
 "code": "AAAAcgAAAJ4AAAB+MAYE7AbCARgMBmwwGGGA",
-"pct": 0.6491
+"pct": 0.6254
 },
 {
 "el": "Ventus",
@@ -684,7 +711,7 @@
 "guide": "https://youtu.be/8CK30oPLB5o",
 "src": "",
 "code": "AAAApgAAAIUAAAB7zbADAAkwACNsAKGGwIwA",
-"pct": 0.6456
+"pct": 0.6221
 },
 {
 "el": "Ventus",
@@ -711,7 +738,7 @@
 "guide": "https://youtu.be/VW-t72XSON4",
 "src": "https://docs.google.com/spreadsheets/d/1pEBZQcQzUGtndS0rCSL0lsD70MO2aNQQPDeSflA8oXk/edit?gid=1455027366",
 "code": "AAAAoAAAAIkAAACFMAbDYAjCMANsADAAw2wA",
-"pct": 0.6383
+"pct": 0.6151
 },
 {
 "el": "Terra",
@@ -738,7 +765,7 @@
 "guide": "",
 "src": "",
 "code": "AAAAnAAAAKEAAAB0wYADYAYwBsBsBqGAAGwA",
-"pct": 0.6277
+"pct": 0.6048
 },
 {
 "el": "Ventus",
@@ -765,7 +792,7 @@
 "guide": "",
 "src": "",
 "code": "AAAApgAAAIUAAAB7MAbbAEYwACNsAKGGwIwA",
-"pct": 0.6198
+"pct": 0.5973
 },
 {
 "el": "Umbra",
@@ -792,7 +819,7 @@
 "guide": "https://youtu.be/JjntJffv3bA?si=6FdkrrO07lQrr9nZ",
 "src": "https://docs.google.com/spreadsheets/d/1Yi2EHrnHe_Rithw_ZihYZYl06-Slaw7_W3FgRVhmGPg/edit?gid=2009632724",
 "code": "AAAAnQAAAJEAAACOzbADADDNgBsAAGwAwAww",
-"pct": 0.61
+"pct": 0.5877
 },
 {
 "el": "Umbra",
@@ -819,7 +846,7 @@
 "guide": "https://youtu.be/JjntJffv3bA?si=6FdkrrO07lQrr9nZ",
 "src": "https://docs.google.com/spreadsheets/d/1Yi2EHrnHe_Rithw_ZihYZYl06-Slaw7_W3FgRVhmGPg/edit?gid=1773193755",
 "code": "AAAAnQAAAJEAAACOMAbDYAYwBhtgAG2AwAwA",
-"pct": 0.6034
+"pct": 0.5814
 },
 {
 "el": "Ventus",
@@ -846,7 +873,7 @@
 "guide": "https://youtu.be/VW-t72XSON4",
 "src": "https://docs.google.com/spreadsheets/d/1pEBZQcQzUGtndS0rCSL0lsD70MO2aNQQPDeSflA8oXk/edit?gid=892623817",
 "code": "AAAAjwAAAIkAAAB7zEgDDAAwBgNsAGGGwAwA",
-"pct": 0.6004
+"pct": 0.5785
 },
 {
 "el": "Umbra",
@@ -873,7 +900,7 @@
 "guide": "https://youtu.be/JjntJffv3bA?si=6FdkrrO07lQrr9nZ",
 "src": "https://docs.google.com/spreadsheets/d/1Yi2EHrnHe_Rithw_ZihYZYl06-Slaw7_W3FgRVhmGPg/edit?gid=1773193755",
 "code": "AAAAnQAAAJEAAACOMAbDYAYwBhtgAG2AwAwA",
-"pct": 0.5985
+"pct": 0.5767
 },
 {
 "el": "Ignis",
@@ -900,7 +927,7 @@
 "guide": "https://youtu.be/c2UFkY52dTc?si=rT3DLQVq52gYnJ1k",
 "src": "https://docs.google.com/spreadsheets/d/1aVp8XhuH9ZJxN_c2syBFq6ITNKLv4QmacH1EdSHu7H8/edit?gid=1154343064",
 "code": "AAAAhgAAAJ4AAAB+MAEDDDbAABgMBqwwGGGA",
-"pct": 0.5749
+"pct": 0.5539
 },
 {
 "el": "Lux",
@@ -927,7 +954,7 @@
 "guide": "https://youtu.be/iWnTY4vn6-w?si=bHSAOyDNGz8N7e10",
 "src": "https://docs.google.com/spreadsheets/d/1bEBF7P5C0XG2pX1P4l-brJ3tTfj2y5wVuDaVWHzUxz0/edit?gid=1796394495",
 "code": "AAAAogAAAHMAAABrMAbbbDYxjsAMAM2IAGAA",
-"pct": 0.5665
+"pct": 0.5458
 },
 {
 "el": "Ignis",
@@ -954,7 +981,7 @@
 "guide": "",
 "src": "",
 "code": "AAAAcgAAAJ4AAAB+MAYk7ADCANgMBswxGBGA",
-"pct": 0.5601
+"pct": 0.5397
 },
 {
 "el": "Umbra",
@@ -981,7 +1008,7 @@
 "guide": "https://youtu.be/JjntJffv3bA?si=6FdkrrO07lQrr9nZ",
 "src": "https://docs.google.com/spreadsheets/d/1Yi2EHrnHe_Rithw_ZihYZYl06-Slaw7_W3FgRVhmGPg/edit?gid=2009632724",
 "code": "AAAAnQAAAJEAAACOzbADADDNgBsAAGwAwAww",
-"pct": 0.5485
+"pct": 0.5286
 },
 {
 "el": "Ignis",
@@ -1008,7 +1035,7 @@
 "guide": "https://youtu.be/m4DS2nEtXQM",
 "src": "",
 "code": "AAAAfgAAAHkAAABsYYbHEYDNsAMAAMGIAB2A",
-"pct": 0.5397
+"pct": 0.52
 },
 {
 "el": "Ignis",
@@ -1035,7 +1062,7 @@
 "guide": "",
 "src": "",
 "code": "AAAAhgAAAHkAAAB+MAbHAgDNsAMMAMwOGAGA",
-"pct": 0.5296
+"pct": 0.5103
 },
 {
 "el": "Aqua",
@@ -1062,7 +1089,7 @@
 "guide": "",
 "src": "https://docs.google.com/spreadsheets/d/1tUKganHflc3phmsBRn5jQFUueuNy7u7YOrM5So5XT1E/edit?gid=1971715024",
 "code": "",
-"pct": 0.5134
+"pct": 0.4947
 },
 {
 "el": "Ventus",
@@ -1089,7 +1116,7 @@
 "guide": "https://youtu.be/8CK30oPLB5o",
 "src": "",
 "code": "AAAApgAAAHgAAAB7zbADAAmsAABgAKGGwIwA",
-"pct": 0.5133
+"pct": 0.4946
 },
 {
 "el": "Terra",
@@ -1116,7 +1143,7 @@
 "guide": "",
 "src": "",
 "code": "",
-"pct": 0.5087
+"pct": 0.4902
 },
 {
 "el": "Lux",
@@ -1143,7 +1170,7 @@
 "guide": "https://youtu.be/iWnTY4vn6-w?si=bHSAOyDNGz8N7e10",
 "src": "",
 "code": "AAAAogAAAHMAAACbzbADYYbNiAAMAMABAAwA",
-"pct": 0.506
+"pct": 0.4875
 },
 {
 "el": "Umbra",
@@ -1170,7 +1197,7 @@
 "guide": "https://youtu.be/JjntJffv3bA?si=6FdkrrO07lQrr9nZ",
 "src": "https://docs.google.com/spreadsheets/d/1Yi2EHrnHe_Rithw_ZihYZYl06-Slaw7_W3FgRVhmGPg/edit?gid=1973367383",
 "code": "AAAAnQAAAJEAAACOzbADADDNgBsAAGwAwAww",
-"pct": 0.5027
+"pct": 0.4844
 },
 {
 "el": "Aqua",
@@ -1197,7 +1224,7 @@
 "guide": "",
 "src": "https://docs.google.com/spreadsheets/d/1tUKganHflc3phmsBRn5jQFUueuNy7u7YOrM5So5XT1E/edit?gid=480925132",
 "code": "",
-"pct": 0.4949
+"pct": 0.4769
 },
 {
 "el": "Lux",
@@ -1224,7 +1251,7 @@
 "guide": "https://youtu.be/iWnTY4vn6-w?si=bHSAOyDNGz8N7e10",
 "src": "",
 "code": "AAAAogAAAGsAAACbzbADYYatiAAAAMABAAwA",
-"pct": 0.4948
+"pct": 0.4767
 },
 {
 "el": "Ignis",
@@ -1251,7 +1278,7 @@
 "guide": "https://youtu.be/c2UFkY52dTc?si=rT3DLQVq52gYnJ1k",
 "src": "https://docs.google.com/spreadsheets/d/1aVp8XhuH9ZJxN_c2syBFq6ITNKLv4QmacH1EdSHu7H8/edit?gid=1890415014",
 "code": "AAAAhgAAAKAAAAB+MAEDDDYwAMNgMKwwGGGA",
-"pct": 0.4928
+"pct": 0.4749
 },
 {
 "el": "Ignis",
@@ -1278,7 +1305,7 @@
 "guide": "https://youtu.be/c2UFkY52dTc?si=rT3DLQVq52gYnJ1k",
 "src": "https://docs.google.com/spreadsheets/d/1aVp8XhuH9ZJxN_c2syBFq6ITNKLv4QmacH1EdSHu7H8/edit?gid=2036290207",
 "code": "AAAAhgAAAI0AAAB+MAEDDDbMMABsAKwwGGGA",
-"pct": 0.4769
+"pct": 0.4596
 },
 {
 "el": "Aqua",
@@ -1305,7 +1332,7 @@
 "guide": "",
 "src": "https://docs.google.com/spreadsheets/d/1k_wbHZrPOR9fhxNhLE4k8zvdU9Z1NIUdPV-EoeW_Ec8/edit?gid=1632405874",
 "code": "",
-"pct": 0.4577
+"pct": 0.441
 },
 {
 "el": "Lux",
@@ -1332,7 +1359,7 @@
 "guide": "https://youtu.be/R-MkppLXwqo?si=v_eEw-F819NyJcuq",
 "src": "https://docs.google.com/spreadsheets/d/1REZu7ktwmg9DMRUiUofq16FXFw6rfNmh1li0fPTrsmY/edit?gid=527086121",
 "code": "",
-"pct": 0.457
+"pct": 0.4404
 },
 {
 "el": "Umbra",
@@ -1359,7 +1386,7 @@
 "guide": "https://youtu.be/VUiktIb7FG4?si=S0pF3v6JsoCPLp9P",
 "src": "https://docs.google.com/spreadsheets/d/17yCFRpsO7qG3HN5Lol_foPpL8QSOGn0VejA_iJsq4vc/edit?gid=92698024",
 "code": "",
-"pct": 0.4555
+"pct": 0.4389
 },
 {
 "el": "Terra",
@@ -1386,7 +1413,7 @@
 "guide": "",
 "src": "https://docs.google.com/spreadsheets/d/1VMlX6UgfFRC5bQIBsZY1fBucRYJKKbyVJ2GPGVhpQA4/edit?gid=1615682881",
 "code": "AAAAjAAAAJ8AAACcMAbbYgDBiBhgMMGAGA2G",
-"pct": 0.4522
+"pct": 0.4357
 },
 {
 "el": "Umbra",
@@ -1413,7 +1440,7 @@
 "guide": "https://youtu.be/VUiktIb7FG4?si=S0pF3v6JsoCPLp9P",
 "src": "https://docs.google.com/spreadsheets/d/17yCFRpsO7qG3HN5Lol_foPpL8QSOGn0VejA_iJsq4vc/edit?gid=1754589053",
 "code": "",
-"pct": 0.443
+"pct": 0.4269
 },
 {
 "el": "Ignis",
@@ -1440,7 +1467,7 @@
 "guide": "https://youtu.be/c2UFkY52dTc?si=rT3DLQVq52gYnJ1k",
 "src": "https://docs.google.com/spreadsheets/d/1aVp8XhuH9ZJxN_c2syBFq6ITNKLv4QmacH1EdSHu7H8/edit?gid=203494535",
 "code": "AAAAhgAAAGsAAAB+MAEDDDZgBhhgBqwwGGGA",
-"pct": 0.4368
+"pct": 0.4209
 },
 {
 "el": "Terra",
@@ -1467,7 +1494,7 @@
 "guide": "https://youtu.be/Neu7ID0u2VU?si=kEXeRIKSGfib75mJ",
 "src": "https://docs.google.com/spreadsheets/d/1VMlX6UgfFRC5bQIBsZY1fBucRYJKKbyVJ2GPGVhpQA4/edit?gid=759190069",
 "code": "AAAAjAAAAJ8AAACczbAbAgDBiBhgMMGAGA2G",
-"pct": 0.4316
+"pct": 0.4159
 },
 {
 "el": "Lux",
@@ -1494,7 +1521,7 @@
 "guide": "https://youtu.be/iWnTY4vn6-w?si=bHSAOyDNGz8N7e10",
 "src": "",
 "code": "AAAAogAAAGsAAACWzbADYYatiAAAAAAAAAwA",
-"pct": 0.4276
+"pct": 0.412
 },
 {
 "el": "Lux",
@@ -1521,7 +1548,7 @@
 "guide": "https://youtu.be/R-MkppLXwqo?si=v_eEw-F819NyJcuq",
 "src": "https://docs.google.com/spreadsheets/d/1REZu7ktwmg9DMRUiUofq16FXFw6rfNmh1li0fPTrsmY/edit?gid=534972980",
 "code": "",
-"pct": 0.4266
+"pct": 0.4111
 },
 {
 "el": "Ventus",
@@ -1548,7 +1575,7 @@
 "guide": "https://youtu.be/VW-t72XSON4",
 "src": "https://docs.google.com/spreadsheets/d/1pEBZQcQzUGtndS0rCSL0lsD70MO2aNQQPDeSflA8oXk/edit?gid=1586330603",
 "code": "AAAAeAAAAIkAAAB7rAbADAAwBhtsAKAGwAwA",
-"pct": 0.4256
+"pct": 0.4101
 },
 {
 "el": "Aqua",
@@ -1575,7 +1602,7 @@
 "guide": "",
 "src": "",
 "code": "AAAAkAAAAH8AAACgzbAjAgAyQABtgDAGwGwG",
-"pct": 0.4122
+"pct": 0.3972
 },
 {
 "el": "Lux",
@@ -1602,7 +1629,7 @@
 "guide": "https://youtu.be/R-MkppLXwqo?si=v_eEw-F819NyJcuq",
 "src": "https://docs.google.com/spreadsheets/d/1REZu7ktwmg9DMRUiUofq16FXFw6rfNmh1li0fPTrsmY/edit?gid=527086121",
 "code": "",
-"pct": 0.4036
+"pct": 0.3889
 },
 {
 "el": "Lux",
@@ -1629,7 +1656,7 @@
 "guide": "https://youtu.be/iWnTY4vn6-w?si=bHSAOyDNGz8N7e10",
 "src": "",
 "code": "AAAAogAAAGsAAAB1zbADYYZsCABgAKABAAwI",
-"pct": 0.402
+"pct": 0.3873
 },
 {
 "el": "Ventus",
@@ -1656,7 +1683,7 @@
 "guide": "https://youtu.be/s95OxrIFLz8?si=KOwfVvaLbMCVW882",
 "src": "https://docs.google.com/spreadsheets/d/1cHa0jWXfRjOm4ZJxWz_u9PQJnxlNOd_JJRWSwuJ9Osk/edit?gid=941133376",
 "code": "AAAAjwAAAIUAAAB7zbADDAAwABtsAGGGwAwA",
-"pct": 0.4019
+"pct": 0.3873
 },
 {
 "el": "Terra",
@@ -1683,7 +1710,7 @@
 "guide": "",
 "src": "https://docs.google.com/spreadsheets/d/1VMlX6UgfFRC5bQIBsZY1fBucRYJKKbyVJ2GPGVhpQA4/edit?gid=1615682881",
 "code": "AAAAjAAAAJ8AAACcMAbbYgDBiBhgMMGAGA2G",
-"pct": 0.399
+"pct": 0.3845
 },
 {
 "el": "Umbra",
@@ -1710,7 +1737,7 @@
 "guide": "",
 "src": "https://docs.google.com/spreadsheets/d/1uafj4GY7-Py_tcZrT3bJUjLLjLY_VN6am9v_FP2-MLI/",
 "code": "AAAAjgAAAJEAAACHXDYEAgAwBtsMAM2wwGAA",
-"pct": 0.3899
+"pct": 0.3757
 },
 {
 "el": "Terra",
@@ -1737,7 +1764,7 @@
 "guide": "https://youtu.be/Neu7ID0u2VU?si=kEXeRIKSGfib75mJ",
 "src": "https://docs.google.com/spreadsheets/d/1VMlX6UgfFRC5bQIBsZY1fBucRYJKKbyVJ2GPGVhpQA4/edit?gid=1968336947",
 "code": "AAAAjAAAAJ8AAACczbAbAgDBiBhgMMGAGA2G",
-"pct": 0.3797
+"pct": 0.3659
 },
 {
 "el": "Aqua",
@@ -1764,7 +1791,7 @@
 "guide": "https://youtu.be/_BS4KqaGKfg?si=kvB522QQEnWLLiqJ",
 "src": "https://docs.google.com/spreadsheets/d/1kjYdH3b4khB8aiF2jlItvgSjG9Gw6GXKf84ZJSGGufM/edit?gid=1075738820",
 "code": "",
-"pct": 0.3693
+"pct": 0.3559
 },
 {
 "el": "Umbra",
@@ -1791,7 +1818,7 @@
 "guide": "",
 "src": "https://docs.google.com/spreadsheets/d/1uafj4GY7-Py_tcZrT3bJUjLLjLY_VN6am9v_FP2-MLI/",
 "code": "AAAAjgAAAJEAAACHXDYEAgAwBtsMAM2wwGAA",
-"pct": 0.3485
+"pct": 0.3359
 },
 {
 "el": "Ventus",
@@ -1818,7 +1845,7 @@
 "guide": "",
 "src": "",
 "code": "AAAAjwAAAIUAAAB7MAbDHAAwANtsAKGGwAwA",
-"pct": 0.3473
+"pct": 0.3347
 },
 {
 "el": "Aqua",
@@ -1845,7 +1872,7 @@
 "guide": "",
 "src": "",
 "code": "AAAAkAAAAKEAAACgzbAggAAwBsBsADABw2AG",
-"pct": 0.3305
+"pct": 0.3184
 },
 {
 "el": "Ventus",
@@ -1872,7 +1899,7 @@
 "guide": "https://youtu.be/s95OxrIFLz8?si=KOwfVvaLbMCVW882",
 "src": "",
 "code": "AAAAjwAAAIQAAAB7zbADDAAwAcAMAGGGwIwA",
-"pct": 0.3153
+"pct": 0.3038
 },
 {
 "el": "Ventus",
@@ -1899,7 +1926,7 @@
 "guide": "https://youtu.be/s95OxrIFLz8?si=KOwfVvaLbMCVW882",
 "src": "",
 "code": "AAAAjwAAAHgAAAB7zbADDACsAABgAGGGwAwA",
-"pct": 0.3025
+"pct": 0.2915
 },
 {
 "el": "Ventus",
@@ -1926,7 +1953,7 @@
 "guide": "",
 "src": "",
 "code": "AAAAjwAAAKEAAAB7zbADDAAwBsBsAGGGwAwA",
-"pct": 0.3014
+"pct": 0.2904
 },
 {
 "el": "Ventus",
@@ -1953,7 +1980,7 @@
 "guide": "",
 "src": "https://docs.google.com/spreadsheets/d/1cHa0jWXfRjOm4ZJxWz_u9PQJnxlNOd_JJRWSwuJ9Osk/edit?gid=1859809261",
 "code": "AAAAeAAAAIUAAAB7rAjADAAwANtsAKAGwAwA",
-"pct": 0.2532
+"pct": 0.244
 },
 {
 "el": "Ventus",
@@ -1980,7 +2007,7 @@
 "guide": "",
 "src": "",
 "code": "AAAAdwAAAIUAAAB7MAbYYAAwANtsAKGGwAwA",
-"pct": 0.2422
+"pct": 0.2334
 },
 {
 "el": "Ventus",
@@ -2007,7 +2034,7 @@
 "guide": "",
 "src": "",
 "code": "AAAAdwAAAIUAAAB7MAbYYAAwANtsAKGGwAwA",
-"pct": 0.215
+"pct": 0.2072
 }
 ]
 }
