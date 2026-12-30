@@ -3,7 +3,7 @@
 "fuente": "Stella Sora Team Rankings · ZiLenTz",
 "url": "https://docs.google.com/spreadsheets/d/1eGTh38V1VD-1O-yyMBB5gnlZw_ykt-WfFmE0Lg4XS8w/htmlview",
 "kofi": "https://ko-fi.com/zilentz_penguin",
-"generado": "2026-12-29T17:12:32Z",
+"generado": "2026-12-30T16:58:13Z",
 "supuestos": [
 "Discos: C1 para los limitados y del pase de batalla, C6 para los gratuitos (principal y apoyos).",
 "Emblemas: las dos mejores estadísticas (1 rara y 1 genérica), o tres a nivel 70 (2 raras y 1 genérica).",
@@ -984,6 +984,33 @@
 "pct": 0.5397
 },
 {
+"el": "Aqua",
+"team": "Chitose AA | Teresa",
+"dmg": 11154041601.0,
+"s": [
+{
+"n": "Chitose",
+"t": "",
+"r": "DPS"
+},
+{
+"n": "Teresa",
+"t": "T5",
+"r": "Support"
+},
+{
+"n": "Suntide Willow",
+"t": "",
+"r": "Support"
+}
+],
+"auto": "Yes",
+"guide": "",
+"src": "",
+"code": "AAAAkAAAAH8AAACgzbAiAgCiQABtgDAGwGwG",
+"pct": 0.5351
+},
+{
 "el": "Umbra",
 "team": "Karin Ultimate | C1 FE Discs",
 "dmg": 11018228547.0,
@@ -1198,33 +1225,6 @@
 "src": "https://docs.google.com/spreadsheets/d/1Yi2EHrnHe_Rithw_ZihYZYl06-Slaw7_W3FgRVhmGPg/edit?gid=1973367383",
 "code": "AAAAnQAAAJEAAACOzbADADDNgBsAAGwAwAww",
 "pct": 0.4844
-},
-{
-"el": "Aqua",
-"team": "Chitose AA | Avg. Temporal",
-"dmg": 9940457904.0,
-"s": [
-{
-"n": "Chitose",
-"t": "",
-"r": "DPS"
-},
-{
-"n": "Freesia",
-"t": "T3",
-"r": "Support"
-},
-{
-"n": "Suntide Willow",
-"t": "",
-"r": "Support"
-}
-],
-"auto": "Yes",
-"guide": "",
-"src": "https://docs.google.com/spreadsheets/d/1tUKganHflc3phmsBRn5jQFUueuNy7u7YOrM5So5XT1E/edit?gid=480925132",
-"code": "",
-"pct": 0.4769
 },
 {
 "el": "Lux",
@@ -1578,33 +1578,6 @@
 "pct": 0.4101
 },
 {
-"el": "Aqua",
-"team": "Chitose AA | Teresa",
-"dmg": 8279836096.0,
-"s": [
-{
-"n": "Chitose",
-"t": "",
-"r": "DPS"
-},
-{
-"n": "Teresa",
-"t": "T5",
-"r": "Support"
-},
-{
-"n": "Suntide Willow",
-"t": "",
-"r": "Support"
-}
-],
-"auto": "Yes",
-"guide": "",
-"src": "",
-"code": "AAAAkAAAAH8AAACgzbAjAgAyQABtgDAGwGwG",
-"pct": 0.3972
-},
-{
 "el": "Lux",
 "team": "Shia AA | T0 Minova",
 "dmg": 8107705000.0,
@@ -1846,33 +1819,6 @@
 "src": "",
 "code": "AAAAjwAAAIUAAAB7MAbDHAAwANtsAKGGwAwA",
 "pct": 0.3347
-},
-{
-"el": "Aqua",
-"team": "Chitose AA | Leafia",
-"dmg": 6637959800.0,
-"s": [
-{
-"n": "Chitose",
-"t": "",
-"r": "DPS"
-},
-{
-"n": "Leafia",
-"t": "",
-"r": "Sub-DPS"
-},
-{
-"n": "Suntide Willow",
-"t": "",
-"r": "Support"
-}
-],
-"auto": "Yes",
-"guide": "",
-"src": "",
-"code": "AAAAkAAAAKEAAACgzbAggAAwBsBsADABw2AG",
-"pct": 0.3184
 },
 {
 "el": "Ventus",
